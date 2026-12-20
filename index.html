@@ -469,6 +469,125 @@ h1#lessonTitle{font-size:22px!important;letter-spacing:-.01em}
  .opts.stack button{font-size:17px!important}
  .rep-note{flex:1 1 100%}
 }
+
+/* ===== BAI HOC MOT MAN HINH: dau trang ghim, tung tro mot man,
+   bai van cuon trong khung rieng, mot cau hoi mot luc ===== */
+#lessonTalk{display:none}
+.lessonhead{position:sticky;top:0;z-index:20;background:rgba(237,243,247,.96);backdrop-filter:blur(8px);padding:6px 0 8px;margin:0 -2px}
+.lessonhead .topbar{position:static;background:none;backdrop-filter:none;padding:0;margin-bottom:5px}
+h1#lessonTitle{font-size:19px!important;margin:2px 2px 7px!important;line-height:1.3}
+#lessonTabs{display:grid;gap:5px}
+#lessonTabs:empty{display:none}
+.steptab{min-height:50px;border-radius:14px;background:#fff;border:1.5px solid var(--line);color:#5A6D7C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px 2px;position:relative;line-height:1.15}
+.steptab .ti{font-size:18px}
+.steptab .tl{font-size:12.5px;font-weight:900;white-space:nowrap}
+.steptab.on{background:#24313D;border-color:#24313D;color:#fff}
+.steptab .tick{position:absolute;top:-5px;right:-3px;width:19px;height:19px;border-radius:50%;background:#35B863;color:#fff;font-size:12px;font-weight:900;display:none;place-items:center;border:2px solid var(--bg)}
+.steptab.done .tick{display:grid}
+.lessonfoot{position:sticky;bottom:0;z-index:20;background:rgba(237,243,247,.97);backdrop-filter:blur(8px);padding:7px 0 calc(7px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.footrow{display:flex;align-items:center;gap:8px}
+#lessonFeedback{flex:1;min-width:0;text-align:left;font-size:15px;font-weight:900;line-height:1.35;min-height:0;margin:0}
+#btnComplete{width:100%;min-height:50px;font-size:17px;margin-bottom:7px}
+.stepnav{flex:0 0 auto;min-height:44px;border-radius:14px;padding:7px 14px;font-size:15px;background:var(--orange);color:#fff;box-shadow:0 3px 0 rgba(35,70,100,.18)}
+.stepnav.ghost{background:#fff;color:#33566F;border:1px solid #D3E0EA;box-shadow:none;padding:7px 12px}
+.steppanel .game{margin:4px 0 8px;padding:13px}
+.game h3{font-size:17px;padding-bottom:8px;margin-bottom:8px}
+.guide{font-size:14.5px;line-height:1.45;margin:2px 0 8px}
+.gamebar{display:flex;align-items:center;gap:8px;margin:2px 0 9px}
+.gamebar .progline{margin:0;flex:1;text-align:left;padding:6px 13px}
+.gamebar .smallbtn{flex:0 0 auto}
+.rowlabel{margin:9px 2px 5px;font-size:12px}
+/* bai van: khung cuon rieng, trang dung yen */
+.passage{max-height:min(290px,34dvh);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;font-size:19px;line-height:1.66;padding:12px 15px;margin:0;scrollbar-width:thin;scrollbar-color:#A9CBE4 transparent}
+.passage::-webkit-scrollbar{width:6px}
+.passage::-webkit-scrollbar-thumb{background:#A9CBE4;border-radius:99px}
+.scrollhint{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:900;color:var(--muted);margin:0 2px 5px}
+.scrollhint .em{letter-spacing:3px;font-size:15px}
+.story-text{max-height:48dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+/* cau hoi doc hieu: mot cau mot luc */
+.compnav{display:flex;align-items:center;gap:6px;margin:11px 0 2px}
+.compnav .clabel{font-size:13px;font-weight:900;color:var(--muted);margin-right:2px}
+.qdot{min-height:34px;width:34px;flex:0 0 34px;border-radius:50%;padding:0;background:var(--soft);border:1.5px solid #D3E0EA;color:#476174;font-size:14px}
+.qdot.on{background:#24313D;border-color:#24313D;color:#fff}
+.qdot.done{background:#D8F5E0;border-color:#35B863;color:#14662F}
+.qdot.on.done{background:#35B863;color:#fff}
+.compnav .qmove{margin-left:auto;display:flex;gap:6px}
+.compnav .qmove button{min-height:36px;border-radius:11px;padding:5px 12px;font-size:14px;background:#fff;border:1px solid #D3E0EA;color:#33566F}
+.compnav .qmove button:disabled{opacity:.4}
+.qline{font-size:17px;margin:9px 0 8px}
+.opts.stack{gap:6px}
+.opts.stack button{font-size:16.5px!important;min-height:47px;padding:8px 14px;border-radius:13px;line-height:1.35}
+/* nut tu gon hon, van du to de cham */
+#vanOpts{gap:6px}
+#vanOpts button{font-size:16.5px!important;min-height:47px;padding:6px 8px;border-radius:13px;line-height:1.3}
+#g2a,#g2b{grid-template-columns:repeat(5,1fr);gap:6px}
+#g2a button,#g2b button{font-size:17.5px!important;min-height:50px;padding:6px 3px;border-radius:13px}
+.g2result{text-align:center;font-size:20px;font-weight:900;color:#1E2D3A;background:#F8FBFD;border:1px solid #E7EFF5;border-radius:13px;padding:9px 10px;margin-top:11px;min-height:46px}
+#g2found{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+#g2found:empty{display:none}
+#e3box .opts,#e4box .opts{gap:6px}
+#e3box .opts button,#e4box .opts button{font-size:17px!important;min-height:45px;padding:6px 11px;border-radius:12px;flex:0 1 auto}
+#e3box .progline,#e4box .progline{margin:0 auto 10px}
+.cards{gap:7px;margin:8px 0}
+.fcard{min-height:92px;padding:8px 4px}
+.fcard .emoji{font-size:32px}
+.fcard .word{font-size:16px!important}
+.microw{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+.microw button{min-height:46px;font-size:15.5px}
+#speakResult{margin:7px 2px 0;font-size:15px!important}
+#speakResult:empty{display:none}
+.feedback:empty{display:none}
+#lessonFeedback:empty{display:block}
+#vanFb{font-size:15px;margin-top:8px;min-height:0}
+@media(max-width:640px){
+ .wrap{padding-bottom:14px}
+ h1#lessonTitle{font-size:17.5px!important}
+ .steptab{min-height:48px}
+ .steptab .ti{font-size:17px}
+ .steptab .tl{font-size:11.5px}
+ .passage{font-size:18.5px;max-height:28dvh;padding:11px 13px}
+ .steppanel .game{padding:11px}
+ #g2a button,#g2b button{font-size:16px!important}
+ #vanOpts{grid-template-columns:repeat(auto-fit,minmax(104px,1fr))}
+ .fcard{min-height:86px}
+ .topbar .chip{font-size:14px}
+ #btnNewEx{font-size:13.5px;padding:6px 10px}
+}
+@media(max-width:380px){.steptab .tl{font-size:10.5px}.qdot{width:31px;flex-basis:31px;min-height:31px}}
+
+/* chinh ta: the gon theo cot, phan hoi ghim duoi man hinh */
+.spell-grid{grid-template-columns:repeat(3,1fr)}
+.spell-card{position:relative;flex-direction:column;align-items:flex-start;gap:7px;min-height:0;padding:12px}
+.spell-card .ic{width:40px;height:40px;flex:0 0 40px;font-size:22px;border-radius:13px}
+.spell-card .st{position:absolute;top:13px;right:12px;margin:0}
+.spcopy{display:block;min-width:0}
+.spcopy h3{font-size:15px;line-height:1.35}
+.spcopy small{display:block;font-size:12.5px;font-weight:800;color:var(--muted);margin-top:3px;line-height:1.35}
+.spell-card:last-child{grid-column:1/-1;flex-direction:row;align-items:center;gap:12px}
+.rulebox,.goldrule{font-size:15px;line-height:1.5;text-align:left}
+.qemoji{flex:0 0 auto;font-size:30px;line-height:1}
+.spellask{font-weight:800;font-size:15px;text-align:center;color:#5A6D7C;margin:6px 0 2px}
+.spellq{font-size:24px;line-height:1.4;margin:6px 0 2px}
+.fillword{font-size:clamp(24px,6vw,34px);padding:14px 8px;line-height:1.35}
+#spellBody .opts button{min-height:54px;font-size:21px}
+#spellFeedback{position:sticky;bottom:0;z-index:20;background:rgba(237,243,247,.97);backdrop-filter:blur(8px);font-size:16px;line-height:1.4;padding:9px 4px calc(9px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));margin:0}
+#spellFeedback:empty{display:none}
+.detpara{max-height:52dvh;overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:640px){
+ .spell-grid{grid-template-columns:1fr 1fr}
+ .spell-card{padding:10px;gap:6px}
+ .spcopy h3{font-size:14px}
+ .spcopy small{font-size:11.5px}
+ .spell-card .st{top:11px;right:10px;font-size:11.5px}
+ .spellq{font-size:21px}
+}
+#g3opts{gap:6px}
+#g3opts button{flex:0 1 auto;font-size:17px;min-height:46px;padding:7px 13px;border-radius:12px}
+
+#spellPlayTitle{font-size:13.5px;padding:6px 10px}
+#spellPlayStars{font-size:13px;padding:6px 9px}
+.detpara{line-height:1.75;padding:10px}
+.detword{font-size:17.5px;min-height:40px;padding:4px 8px;margin:1.5px;border-radius:10px}
 </style>
 </head>
 <body>
@@ -488,7 +607,7 @@ h1#lessonTitle{font-size:22px!important;letter-spacing:-.01em}
       <div class="subject sub-tv" id="goTV" role="button" tabindex="0" aria-label="Học Tiếng Việt"><div class="big">📖</div><div class="sub-copy"><h2>Tiếng Việt</h2><p id="tvProgText">0/36 bài · ⭐ 0</p><div class="progress" style="background:rgba(255,255,255,.35)"><div id="tvBar"></div></div></div></div>
       <div class="subject sub-math" id="goMath" role="button" tabindex="0" aria-label="Học Toán"><div class="big">🔢</div><div class="sub-copy"><h2>Toán</h2><p id="mathProgText">0/28 bài · ⭐ 0</p><div class="progress" style="background:rgba(255,255,255,.35)"><div id="mathBar"></div></div></div></div>
     </div>
-    <button class="spell-hero" id="goSpell"><span class="big rowicon">✍️</span><span class="spell-copy"><h2>Luyện chính tả</h2><p>l/n • ch/tr • s/x • r/d/gi • g/gh • ng/ngh • 🕵️ Thám tử tìm lỗi sai</p><p id="spellProgText">0/7 trò · ⭐ 0</p><span class="progress" style="background:rgba(255,255,255,.35)"><span id="spellBar" style="display:block;height:100%;background:linear-gradient(90deg,var(--yellow),#fff);width:0%"></span></span></span><span class="chev" aria-hidden="true">›</span></button>
+    <button class="spell-hero" id="goSpell"><span class="big rowicon">✍️</span><span class="spell-copy"><h2>Luyện chính tả</h2><p>l/n • ch/tr • s/x • r/d/gi • c/k/qu • hỏi/ngã • iê/yê • 🕵️ Thám tử</p><p id="spellProgText">0/13 trò · ⭐ 0</p><span class="progress" style="background:rgba(255,255,255,.35)"><span id="spellBar" style="display:block;height:100%;background:linear-gradient(90deg,var(--yellow),#fff);width:0%"></span></span></span><span class="chev" aria-hidden="true">›</span></button>
     <div class="bedrow">
       <span class="rowicon">🌙</span>
       <div class="bed-copy"><h2>Truyện kể trước khi ngủ</h2><div id="bedtimeTeaser"></div></div>
@@ -508,12 +627,21 @@ h1#lessonTitle{font-size:22px!important;letter-spacing:-.01em}
 
   <!-- LESSON -->
   <section id="scr-lesson" class="hidden">
-    <div class="topbar"><button class="btn-white" id="btnBackMap">⬅️ Bản đồ</button><span class="chip" id="lessonStars">⭐⭐⭐</span><button class="btn-green" id="btnNewEx">🔄 Làm bài mới</button></div>
-    <h1 id="lessonTitle" style="font-size:30px;margin:6px 0"></h1>
+    <div class="lessonhead">
+      <div class="topbar"><button class="btn-white" id="btnBackMap">⬅️ Bản đồ</button><span class="chip" id="lessonStars">⭐⭐⭐</span><button class="btn-green" id="btnNewEx">🔄 Bài mới</button></div>
+      <h1 id="lessonTitle"></h1>
+      <div id="lessonTabs" role="tablist" aria-label="Các phần của bài học"></div>
+    </div>
     <div class="bubble" id="lessonTalk">Gấu tự đọc to, rõ từng chữ nhé! 📖</div>
     <div id="lessonBody"></div>
-    <div class="feedback" id="lessonFeedback"></div>
-    <div style="text-align:center;margin-top:10px"><button class="btn-orange hidden" id="btnComplete">🎉 Hoàn thành bài – Nhận sao!</button></div>
+    <div class="lessonfoot">
+      <button class="btn-orange hidden" id="btnComplete">🎉 Hoàn thành bài – Nhận sao!</button>
+      <div class="footrow">
+        <div class="feedback" id="lessonFeedback" aria-live="polite"></div>
+        <button class="stepnav ghost hidden" id="btnStepPrev" onclick="goStep(_stepIdx-1)" aria-label="Phần trước">‹</button>
+        <button class="stepnav hidden" id="btnStepNext" onclick="goStep(_stepIdx+1)">Tiếp ›</button>
+      </div>
+    </div>
   </section>
 
 
@@ -539,13 +667,13 @@ h1#lessonTitle{font-size:22px!important;letter-spacing:-.01em}
   <!-- SPELL MAP -->
   <section id="scr-spell" class="hidden">
     <div class="topbar"><button class="btn-white" data-back="home">⬅️ Về</button><span class="chip">✍️ Luyện chính tả</span><span class="chip">⭐ <span id="spellStars">0</span></span></div>
-    <p class="screen-note">Mỗi trò 10 câu. Sai thì chọn lại, cuối trò có bảng từ đúng để xem.</p>
+    <p class="screen-note">13 trò, hơn 250 câu. Mỗi lượt máy bốc 10 câu khác nhau nên chơi lại không bị trùng. Sai thì chọn lại, cuối trò có bảng từ đúng.</p>
     <div id="spellList" class="spell-grid"></div>
   </section>
 
   <!-- SPELL PLAY -->
   <section id="scr-spellplay" class="hidden">
-    <div class="topbar"><button class="btn-white" id="btnBackSpell">⬅️ Mục chính tả</button><span class="chip" id="spellPlayTitle">Trò chính tả</span><span class="chip" id="spellPlayStars">☆☆☆</span></div>
+    <div class="topbar"><button class="btn-white" id="btnBackSpell">⬅️ Chính tả</button><span class="chip" id="spellPlayTitle">Trò chính tả</span><span class="chip" id="spellPlayStars">☆☆☆</span></div>
     <div id="spellBody"></div>
     <div class="feedback" id="spellFeedback"></div>
   </section>
@@ -743,8 +871,8 @@ function refreshHome(){
  document.getElementById("tvProgText").textContent=tvDone+"/"+TV.length+" bài · ⭐ "+sumObj(S.tv);
  document.getElementById("mathProgText").textContent=mDone+"/"+MATH.length+" bài · ⭐ "+sumObj(S.math);
  document.getElementById("tvBar").style.width=(tvDone/TV.length*100)+"%"; document.getElementById("mathBar").style.width=(mDone/MATH.length*100)+"%";
- var spT=document.getElementById("spellProgText"); if(spT){ var spDone=0; if(S.spell)for(var sk in S.spell){ if(S.spell[sk]>0)spDone++; } spT.textContent=spDone+"/7 trò · ⭐ "+(S.spell?sumObj(S.spell):0); }
- var spB=document.getElementById("spellBar"); if(spB){ var spDone2=0; if(S.spell)for(var sk2 in S.spell){ if(S.spell[sk2]>0)spDone2++; } spB.style.width=(spDone2/7*100)+"%"; }
+ var spT=document.getElementById("spellProgText"); if(spT){ var spDone=0; if(S.spell)for(var sk in S.spell){ if(S.spell[sk]>0)spDone++; } spT.textContent=spDone+"/"+(typeof SPELLGAMES!=="undefined"?SPELLGAMES.length+1:13)+" trò · ⭐ "+(S.spell?sumObj(S.spell):0); }
+ var spB=document.getElementById("spellBar"); if(spB){ var spDone2=0; if(S.spell)for(var sk2 in S.spell){ if(S.spell[sk2]>0)spDone2++; } spB.style.width=(spDone2/(typeof SPELLGAMES!=="undefined"?SPELLGAMES.length+1:13)*100)+"%"; }
  try{renderBedtimeTeaser();}catch(e){}
 }
 function sumObj(o){var n=0;for(var k in o)n+=o[k];return n;}
@@ -905,7 +1033,7 @@ function renderReport(){
   +tile(tot?acc+"%":"—",tot?("đúng · "+tot+" câu đã làm"):"chưa làm câu nào")
   +tile((tvN+mN)+"/"+(TV.length+MATH.length),"bài đã xong")
   +tile((S.bedtime?S.bedtime.readWeek.length:0)+"/3","truyện tuần này")
-  +'</div><p class="rep-line">Tiếng Việt '+tvN+"/"+TV.length+' · Toán '+mN+"/"+MATH.length+' · Chính tả '+spN+'/7 trò · Sao ngủ ngon '+(S.bedtime?S.bedtime.goodnightStars:0)+(tot?"":' · Học vài bài rồi báo cáo sẽ có số liệu ở đây')+'</p>';
+  +'</div><p class="rep-line">Tiếng Việt '+tvN+"/"+TV.length+' · Toán '+mN+"/"+MATH.length+' · Chính tả '+spN+'/'+(typeof SPELLGAMES!=="undefined"?SPELLGAMES.length+1:13)+' trò · Sao ngủ ngon '+(S.bedtime?S.bedtime.goodnightStars:0)+(tot?"":' · Học vài bài rồi báo cáo sẽ có số liệu ở đây')+'</p>';
  function esc(x){return String(x==null?"":x).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
  var tags=[]; for(var k in R.byTag){ var v=R.byTag[k]||{}; var c=Number(v.c)||0, w=Number(v.w)||0; tags.push({key:k,label:esc(v.label),subject:(v.subject==="math"?"math":"tv"),lessonId:Math.max(1,Math.min(36,parseInt(v.lessonId,10)||1)),c:c,w:w,tot:c+w}); }
  var weak=tags.filter(function(t){return t.w>0;}).sort(function(a,b){return (b.w-a.w)||((a.c/a.tot)-(b.c/b.tot));}).slice(0,5);
@@ -932,34 +1060,94 @@ function openMap(sub){curSubject=sub; show("map"); document.getElementById("mapT
 function shuffle(a){a=a.slice(); for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t;} return a;}
 function rnd(a,b){return a+Math.floor(Math.random()*(b-a+1));}
 function fb(msg,good){var f=document.getElementById("lessonFeedback"); f.textContent=msg; f.style.color=good===false?"#C62828":"#1B7A38"; if(good){speak(msg);} }
-function markGame(n){ gamesDone[n]=true; var need=gamesNeeded||3; if(Object.keys(gamesDone).length>=need){document.getElementById("btnComplete").classList.remove("hidden"); if(curSubject==="math"){ fb("Bé làm xong 10 bài Toán rồi! Bấm nhận sao nhé! 🎉"); speak("Bé làm xong mười bài toán rồi! Bấm nhận sao nhé!"); } else { fb("Bé làm xong 3 trò rồi! Bấm nhận sao nhé! 🎉"); speak("Bé làm xong ba trò rồi! Bấm nhận sao nhé!"); } } refreshCompleteStars(); }
+function markGame(n){ gamesDone[n]=true; var need=gamesNeeded||3; if(Object.keys(gamesDone).length>=need){document.getElementById("btnComplete").classList.remove("hidden"); if(curSubject==="math"){ fb("Bé làm xong 10 bài Toán rồi! Bấm nhận sao nhé! 🎉"); speak("Bé làm xong mười bài toán rồi! Bấm nhận sao nhé!"); } else { fb("Bé làm xong 3 trò rồi! Bấm nhận sao nhé! 🎉"); speak("Bé làm xong ba trò rồi! Bấm nhận sao nhé!"); } } refreshCompleteStars(); if(typeof paintSteps==="function") paintSteps(); }
 function refreshCompleteStars(){ var need=gamesNeeded||3; var done=Object.keys(gamesDone).length; var stars=(need<=1)?(done>=1?3:0):Math.min(3,done); document.getElementById("lessonStars").textContent="⭐".repeat(stars)+"☆".repeat(3-stars); }
 /* ============ TIENG VIET LESSON ============ */
 function openLesson(id){
  show("lesson"); gamesDone={}; mathCorrect=0; gamesNeeded=(curSubject==="math"?1:3); document.getElementById("btnComplete").classList.add("hidden"); document.getElementById("lessonFeedback").textContent=""; refreshCompleteStars();
  if(curSubject==="tv"){ curLesson=TV[id-1]; renderTV(curLesson); } else { curLesson=MATH[id-1]; renderMath(curLesson); }
 }
+/* ============ BAI HOC TUNG PHAN MOT MAN HINH ============
+   Dau trang va thanh phan duoc ghim; moi luc chi hien mot phan nen
+   be khong phai keo trang xuong de tim tro tiep theo. */
+var _steps=[], _stepIdx=0;
+function setSteps(steps){
+ _steps=steps||[]; _stepIdx=0;
+ var tabs=document.getElementById("lessonTabs");
+ tabs.style.gridTemplateColumns=_steps.length?("repeat("+_steps.length+",1fr)"):"";
+ tabs.innerHTML=_steps.map(function(st,i){
+  return '<button class="steptab" id="steptab'+i+'" role="tab" onclick="goStep('+i+')"><span class="tick">✓</span><span class="ti">'+st.icon+'</span><span class="tl">'+st.label+'</span></button>';
+ }).join("");
+ document.getElementById("lessonBody").innerHTML=_steps.map(function(st,i){
+  return '<div class="steppanel'+(i?" hidden":"")+'" id="steppanel'+i+'">'+st.html+'</div>';
+ }).join("");
+ paintSteps();
+}
+function clearSteps(){
+ _steps=[]; _stepIdx=0;
+ var tabs=document.getElementById("lessonTabs"); tabs.innerHTML=""; tabs.style.gridTemplateColumns="";
+ paintSteps();
+}
+function goStep(i){
+ if(i<0||i>=_steps.length) return;
+ _stepIdx=i;
+ _steps.forEach(function(_,j){
+  document.getElementById("steppanel"+j).classList.toggle("hidden",j!==i);
+ });
+ var f=document.getElementById("lessonFeedback"); if(f) f.textContent="";
+ paintSteps();
+ window.scrollTo(0,0);
+}
+function paintSteps(){
+ _steps.forEach(function(st,j){
+  var t=document.getElementById("steptab"+j); if(!t) return;
+  t.classList.toggle("on",j===_stepIdx);
+  t.classList.toggle("done",!!(st.game&&gamesDone[st.game]));
+  t.setAttribute("aria-selected",j===_stepIdx?"true":"false");
+ });
+ var prev=document.getElementById("btnStepPrev"), next=document.getElementById("btnStepNext");
+ prev.classList.toggle("hidden",!_steps.length||_stepIdx===0);
+ next.classList.toggle("hidden",!_steps.length||_stepIdx>=_steps.length-1);
+ if(_steps.length&&_stepIdx<_steps.length-1) next.textContent=_steps[_stepIdx+1].label+" ›";
+}
+function passageHTML(l){
+ return '<p class="scrollhint"><span class="em" aria-hidden="true">'+l.se+' '+l.items.map(function(it){return it[2];}).join(" ")+'</span><span>↑↓ cuộn trong khung</span></p>'
+  +'<div class="passage" tabindex="0" role="region" aria-label="Bài văn, cuộn trong khung để đọc tiếp">'+l.sent+'</div>';
+}
 function renderTV(l){
  document.getElementById("lessonTitle").textContent="Bài "+l.id+": "+l.t;
  document.getElementById("lessonTalk").textContent=l.read?"Gấu đọc chậm từng câu, thật rõ, rồi trả lời 5 câu hỏi nhé! 📖":(l.errMain?"Gấu làm thám tử chữ nhé: tìm từ viết SAI trong từng câu rồi sửa cho đúng! 🔍":"Gấu làm lần lượt các trò bên dưới, xong hết là nhận sao nhé! ⭐");
- var h="";
- if(l.read){ h+='<div class="game"><h3>📖 Bài văn dài – Đọc thật chậm, rõ từng câu</h3><div class="scenes" aria-hidden="true">'+l.se+' '+l.items.map(function(it){return it[2];}).join(" ")+'</div><p class="passage">'+l.sent+'</p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn-pink" onclick="startSpeak(true)">🎤 Bé đọc lại cả bài</button></div></div>'; }
- h+='<div class="cards">'+l.items.map(function(it,i){return '<div class="fcard" onclick="tapCard('+i+')"><div class="letter" style="font-size:34px;line-height:1.2">'+it[0]+'</div><div class="emoji">'+it[2]+'</div><div class="word" style="font-size:20px">'+it[1]+'</div></div>';}).join("")+'</div>';
- h+='<div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn-pink" onclick="startSpeak()">🎤 Tập đọc bằng micro</button></div>';
- h+='<p id="speakResult" style="font-weight:900;font-size:18px"></p>';
- /* Game 1: Chon tu dung van */
- h+='<div class="game"><h3>🎯 Trò 1: Chọn từ đúng vần</h3><p class="guide">Chủ đề <b>'+((VAN[l.id]||{}).r||"vần của bài")+'</b>. Từ đúng và từ sai đang lẫn vào nhau, Gấu chạm vào <b>tất cả từ đúng</b> nhé.</p><p class="progline" id="vanProg"></p><div class="opts" id="vanOpts"></div><p class="feedback" id="vanFb"></p><div id="vanAns"></div><button class="btn-green" onclick="newVan()">🔄 Lượt mới</button></div>';
- /* Game 2 ghep TU thanh tu co nghia + noi tu */
- h+='<div class="game"><h3>🧩 Trò 2: Nối từ thành TỪ CÓ NGHĨA</h3><p class="guide">Chạm <b>một từ ở hàng trên</b> rồi <b>một từ ở hàng dưới</b> để ghép thành từ có nghĩa, ví dụ <b>hoa + hồng</b>. Cả bài có 10 từ.</p><p class="progline" id="g2prog">🎯 Đã ghép đúng: 0 / 10 từ</p><p class="rowlabel">Hàng trên</p><div class="opts" id="g2a"></div><p class="rowlabel">Hàng dưới</p><div class="opts" id="g2b"></div><div class="bigQ" id="g2result">? + ? = ?</div><div id="g2found"></div><button class="btn-green" onclick="newG2()">🔄 Chơi lại từ đầu</button></div>';
- /* Game 3 sentence / special */
- if(l.errMain){ h+='<div class="game"><h3>🔍 Trò 3: Tìm lỗi sai trong câu – Mỗi đề 5 câu</h3><p class="guide">Đề này có <b>5 câu liền</b>. Đọc từng câu thật kỹ, chạm vào <b>từ viết sai</b>, rồi chọn <b>cách sửa đúng</b>. Sửa đúng cả 5 câu mới được sao nhé thám tử!</p><div id="e3box"></div></div>'; }
- else if(l.dict){ h+='<div class="game"><h3>✍️ Trò 3: Nghe – viết chính tả</h3><p class="guide">Nghe câu rồi chạm các từ theo đúng thứ tự:</p><button class="btn-blue" onclick="speak(curLesson.sent)">🔊 Nghe câu</button><div class="opts" id="g3opts"></div><div class="bigQ" id="g3built"></div></div>'; }
- else if(l.write){ h+='<div class="game"><h3>✍️ Trò 3: Tập viết vào ô ly</h3><p class="guide">Nhìn chữ mẫu to rồi bé viết theo vào vở ô ly nhé!</p><div class="writebox" id="writeBox">a</div><div class="opts">'+l.items.map(function(it){return '<button onclick="document.getElementById(\'writeBox\').textContent=\''+it[1]+'\'">'+it[1]+'</button>';}).join("")+'</div><button class="btn-green" style="margin-top:12px" onclick="markGame(3);fb(\'Bé tập viết giỏi lắm! ⭐\')">✅ Bé viết xong rồi</button></div>'; }
- else if(l.story){ h+='<div class="game"><h3>📖 Trò 3: Kể chuyện theo tranh</h3><div class="story"><span>🌅</span><span>🍞</span><span>🎒</span><span>😄</span></div><p class="guide">Bé kể theo thứ tự: dậy sớm → ăn sáng → đi học → vui vẻ</p><button class="btn-pink" onclick="startSpeakStory()">🎤 Bé kể thử</button> <button class="btn-green" onclick="markGame(3);fb(\'Bé kể chuyện rất hay và sáng tạo! ⭐\')">✅ Bé kể xong rồi</button></div>'; }
- else { h+='<div class="game"><h3>'+(l.read?"📖 Trò 3: Đọc hiểu bài văn – Trả lời 5 câu hỏi":"📖 Trò 3: Đọc đoạn văn dài & trả lời 5 câu hỏi")+'</h3>'+(l.read?"":'<div class="scenes" aria-hidden="true">'+l.se+' '+l.items.map(function(it){return it[2];}).join(" ")+'</div><div class="passage">'+l.sent+'</div>')+'<p class="guide">Đọc kỹ bài văn rồi trả lời <b>cả 5 câu hỏi</b> dưới đây.</p>'+compBlocks(l)+'</div>'; }
- /* Game 4 find the mistake - in every TV lesson */
- h+='<div class="game"><h3>🔍 Trò 4: Thám tử tìm lỗi sai – Mỗi lượt 5 câu</h3><p class="guide">Mỗi câu có một từ viết sai. Gấu chạm vào từ sai rồi chọn cách sửa đúng, đủ 5 câu là có sao.</p><div id="e4box"></div></div>';
- document.getElementById("lessonBody").innerHTML=h;
+ var steps=[];
+ /* Phan 1: bai van (neu la bai doc dai) + the tu moi + micro */
+ var h0="";
+ if(l.read){ h0+='<div class="game"><h3>📖 Bài văn dài – Đọc chậm, rõ từng câu</h3>'+passageHTML(l)+'<div class="microw"><button class="btn-pink" onclick="startSpeak(true)">🎤 Bé đọc lại cả bài</button></div></div>'; }
+ h0+='<div class="game"><h3>'+(l.read?"🔑 Từ khó trong bài":"🔑 Từ mới của bài")+'</h3><p class="guide">Chạm vào một thẻ rồi đọc to từ đó nhé.</p><div class="cards">'+l.items.map(function(it,i){return '<div class="fcard" onclick="tapCard('+i+')"><div class="letter">'+it[0]+'</div><div class="emoji">'+it[2]+'</div><div class="word">'+it[1]+'</div></div>';}).join("")+'</div><div class="microw"><button class="btn-pink" onclick="startSpeak()">🎤 Tập đọc bằng micro</button></div><p id="speakResult"></p></div>';
+ steps.push({icon:l.read?"📖":"🔑",label:l.read?"Đọc bài":"Từ mới",html:h0});
+ /* Tro 1: chon tu dung van */
+ steps.push({icon:"🎯",label:"Chọn từ",game:1,html:
+  '<div class="game"><h3>🎯 Trò 1: Chọn từ đúng vần</h3><p class="guide">Chủ đề <b>'+((VAN[l.id]||{}).r||"vần của bài")+'</b>. Từ đúng và từ sai đang lẫn vào nhau, Gấu chạm vào <b>tất cả từ đúng</b> nhé.</p><div class="gamebar"><p class="progline" id="vanProg"></p><button class="smallbtn" onclick="newVan()">🔄 Lượt mới</button></div><div class="opts" id="vanOpts"></div><p class="feedback" id="vanFb"></p><div id="vanAns"></div></div>'});
+ /* Tro 2: ghep 5 cap tu */
+ steps.push({icon:"🧩",label:"Ghép từ",game:2,html:
+  '<div class="game"><h3>🧩 Trò 2: Ghép 5 cặp từ có nghĩa</h3><p class="guide">Chạm <b>một từ ở hàng trên</b> rồi <b>một từ ở hàng dưới</b>, ví dụ <b>hoa + hồng</b>.</p><div class="gamebar"><p class="progline" id="g2prog">🎯 Đã ghép đúng: 0 / 5 cặp</p><button class="smallbtn" onclick="newG2()">🔄 5 cặp khác</button></div><p class="rowlabel">Hàng trên</p><div class="opts" id="g2a"></div><p class="rowlabel">Hàng dưới</p><div class="opts" id="g2b"></div><div class="g2result" id="g2result">? + ? = ?</div><div id="g2found"></div></div>'});
+ /* Tro 3: doc hieu / chinh ta / tap viet / ke chuyen / tim loi sai */
+ var h3, icon3="❓", label3="Đọc hiểu";
+ if(l.errMain){ icon3="🔍"; label3="Tìm lỗi";
+  h3='<div class="game"><h3>🔍 Trò 3: Tìm lỗi sai trong câu</h3><p class="guide">Đề có <b>5 câu</b>, mỗi câu một từ viết sai. Chạm vào <b>từ sai</b>, rồi chọn <b>cách sửa đúng</b>.</p><div id="e3box"></div></div>'; }
+ else if(l.dict){ icon3="✍️"; label3="Chính tả";
+  h3='<div class="game"><h3>✍️ Trò 3: Nghe – viết chính tả</h3><p class="guide">Nghe câu rồi chạm các từ theo đúng thứ tự:</p><button class="btn-blue" onclick="speak(curLesson.sent)">🔊 Nghe câu</button><div class="opts" id="g3opts"></div><div class="bigQ" id="g3built"></div></div>'; }
+ else if(l.write){ icon3="✍️"; label3="Tập viết";
+  h3='<div class="game"><h3>✍️ Trò 3: Tập viết vào ô ly</h3><p class="guide">Nhìn chữ mẫu to rồi bé viết theo vào vở ô ly nhé!</p><div class="writebox" id="writeBox">a</div><div class="opts">'+l.items.map(function(it){return '<button onclick="document.getElementById(\'writeBox\').textContent=\''+it[1]+'\'">'+it[1]+'</button>';}).join("")+'</div><button class="btn-green" style="margin-top:12px" onclick="markGame(3);fb(\'Bé tập viết giỏi lắm! ⭐\')">✅ Bé viết xong rồi</button></div>'; }
+ else if(l.story){ icon3="🎭"; label3="Kể chuyện";
+  h3='<div class="game"><h3>📖 Trò 3: Kể chuyện theo tranh</h3><div class="story"><span>🌅</span><span>🍞</span><span>🎒</span><span>😄</span></div><p class="guide">Bé kể theo thứ tự: dậy sớm → ăn sáng → đi học → vui vẻ</p><button class="btn-pink" onclick="startSpeakStory()">🎤 Bé kể thử</button> <button class="btn-green" onclick="markGame(3);fb(\'Bé kể chuyện rất hay và sáng tạo! ⭐\')">✅ Bé kể xong rồi</button></div>'; }
+ else {
+  /* Bai van nam ngay tren cau hoi va cuon trong khung rieng, ke ca o
+     bai doc dai, de be tra loi ma khong phai quay lai phan truoc. */
+  h3='<div class="game"><h3>📖 Trò 3: Đọc hiểu – 5 câu hỏi</h3>'+passageHTML(l)+'<div id="compBox"></div></div>'; }
+ steps.push({icon:icon3,label:label3,game:3,html:h3});
+ /* Tro 4: tham tu tim loi sai, co o moi bai Tieng Viet */
+ steps.push({icon:"🕵️",label:"Thám tử",game:4,html:
+  '<div class="game"><h3>🕵️ Trò 4: Thám tử tìm lỗi sai</h3><p class="guide">Mỗi câu có một từ viết sai. Gấu chạm vào từ sai rồi chọn cách sửa đúng, đủ 5 câu là có sao.</p><div id="e4box"></div></div>'});
+ setSteps(steps);
  buildVan(); newG2(); buildG3(); buildErrGame("e3",3); buildErrGame("e4",4);
 }
 var curCard=0;
@@ -1037,29 +1225,45 @@ function pickVan(btn,i){
 function newVan(){ buildVan(); var f=document.getElementById("vanFb"); if(f) f.textContent=""; }
 var g2pairs=[["hoa","hồng","hoa hồng","🌹"],["bàn","học","bàn học","🪑"],["xe","đạp","xe đạp","🚲"],["máy","bay","máy bay","✈️"],["bút","chì","bút chì","✏️"],["cặp","sách","cặp sách","🎒"],["áo","mưa","áo mưa","🌧️"],["trường","học","trường học","🏫"],["công","viên","công viên","🌳"],["bệnh","viện","bệnh viện","🏥"]];
 var g2sel={a:null,b:null}, _g2list=[], _g2done={}, _g2found=0;
-function newG2(){ g2sel={a:null,b:null}; _g2done={}; _g2found=0; _g2list=((typeof PAIRS!=="undefined"&&curLesson&&PAIRS[curLesson.id])||g2pairs).slice();
+/* Moi luot chi 5 cap, boc ngau nhien tu 10 cap cua bai nen choi lai
+   van gap tu moi. Trong mot luot khong co hai tu dau hoac hai tu sau
+   trung nhau (truoc day "tieng" hien hai lan o hang tren), be khong
+   phai doan nut nao moi dung. */
+function pickG2Pairs(bank,n){
+ var best=[];
+ for(var t=0;t<300&&best.length<n;t++){
+  var a={}, b={}, out=[];
+  shuffle(bank.slice()).forEach(function(p){
+   if(out.length<n&&!a[p[0]]&&!b[p[1]]){ a[p[0]]=1; b[p[1]]=1; out.push(p); }
+  });
+  if(out.length>best.length) best=out;
+ }
+ return best.length?n<=best.length?best:bank.slice(0,n):bank.slice(0,n);
+}
+function newG2(){ g2sel={a:null,b:null}; _g2done={}; _g2found=0;
+ _g2list=pickG2Pairs(((typeof PAIRS!=="undefined"&&curLesson&&PAIRS[curLesson.id])||g2pairs).slice(),5);
  var res=document.getElementById("g2result"); if(res) res.textContent="? + ? = ?";
- var prog=document.getElementById("g2prog"); if(prog) prog.textContent="🎯 Đã ghép đúng: 0 / "+_g2list.length+" từ";
+ var prog=document.getElementById("g2prog"); if(prog) prog.textContent="🎯 Đã ghép đúng: 0 / "+_g2list.length+" cặp";
  var fd=document.getElementById("g2found"); if(fd) fd.innerHTML="";
  var firsts=shuffle(_g2list.map(function(p){return p[0];})), seconds=shuffle(_g2list.map(function(p){return p[1];}));
  var ea=document.getElementById("g2a"), eb=document.getElementById("g2b"); if(!ea||!eb) return;
  ea.innerHTML=firsts.map(function(x){return '<button style="font-size:21px" onclick="pickG2(\'a\',this)">'+x+'</button>';}).join("");
  eb.innerHTML=seconds.map(function(x){return '<button style="font-size:21px" onclick="pickG2(\'b\',this)">'+x+'</button>';}).join("");
 }
-function pickG2(k,btn){ if(!btn||btn.disabled) return; g2sel[k]=btn; [].forEach.call(btn.parentNode.children,function(c){ if(!c.disabled) c.style.outline=""; }); btn.style.outline="4px solid #3FA7F5";
+function pickG2(k,btn){ if(!btn||btn.disabled) return; g2sel[k]=btn; [].forEach.call(btn.parentNode.children,function(c){ if(!c.disabled) c.style.outline=""; }); btn.style.outline="3px solid #3FA7F5";
  if(g2sel.a&&g2sel.b){ var ba=g2sel.a, bb=g2sel.b; var a=ba.textContent.trim(), b=bb.textContent.trim(); var idx=-1;
   for(var i=0;i<_g2list.length;i++){ if(!_g2done[i]&&_g2list[i][0]===a&&_g2list[i][1]===b){ idx=i; break; } }
   var res=document.getElementById("g2result");
   if(idx>=0){ _g2done[idx]=true; _g2found++; var p=_g2list[idx]; logAnswer(true);
    ba.classList.add("correct"); bb.classList.add("correct"); ba.disabled=true; bb.disabled=true; ba.style.outline=""; bb.style.outline="";
    if(res) res.textContent=a+" + "+b+" = "+p[2]+" "+p[3];
-   var fd=document.getElementById("g2found"); if(fd) fd.innerHTML+='<span style="display:inline-block;background:#D9FBE3;border:2px solid #3ECF6A;border-radius:999px;padding:6px 12px;margin:3px;font-weight:900;font-size:17px">✔ '+p[2]+' '+p[3]+'</span>';
-   var prog=document.getElementById("g2prog"); if(prog) prog.textContent="🎯 Đã ghép đúng: "+_g2found+" / "+_g2list.length+" từ";
-   if(_g2found>=_g2list.length){ fb("Giỏi quá! Bé ghép đúng cả "+_g2list.length+" từ có nghĩa của bài rồi! ⭐"); markGame(2); }
-   else fb("Ghép đúng “"+p[2]+"” rồi! Còn "+(_g2list.length-_g2found)+" từ nữa, bé ghép tiếp nhé! ⭐");
+   var fd=document.getElementById("g2found"); if(fd) fd.innerHTML+='<span style="background:#D9FBE3;border:1.5px solid #3ECF6A;border-radius:999px;padding:4px 11px;font-weight:900;font-size:15px">✔ '+p[2]+' '+p[3]+'</span>';
+   var prog=document.getElementById("g2prog"); if(prog) prog.textContent="🎯 Đã ghép đúng: "+_g2found+" / "+_g2list.length+" cặp";
+   if(_g2found>=_g2list.length){ fb("Giỏi quá! Bé ghép đúng cả "+_g2list.length+" cặp rồi! ⭐ Muốn 5 cặp khác thì bấm 🔄 nhé."); markGame(2); }
+   else fb("Ghép đúng “"+p[2]+"” rồi! Còn "+(_g2list.length-_g2found)+" cặp nữa ⭐");
   } else { logAnswer(false); if(res) res.textContent=a+" + "+b+" = ?";
    ba.classList.add("wrong"); bb.classList.add("wrong");
-   fb("“"+a+" + "+b+"” chưa phải là một trong 10 từ ghép của bài này. Bé thử ghép cặp khác nhé 💪",false);
+   fb("“"+a+" + "+b+"” chưa phải một trong 5 cặp của lượt này. Bé thử cặp khác nhé 💪",false);
    (function(x,y){ setTimeout(function(){ x.classList.remove("wrong"); y.classList.remove("wrong"); x.style.outline=""; y.style.outline=""; },900); })(ba,bb);
   }
   g2sel={a:null,b:null};
@@ -1139,11 +1343,34 @@ var COMPX={
 34:[{q:"Bé đến trường học bằng cách nào?",opts:["Đạp xe đạp chầm chậm 🚲","Đi bộ 🚶","Bố đưa bằng xe máy 🛵"],ans:"Đạp xe đạp chầm chậm 🚲"},{q:"Vừa vào lớp, bé lấy gì ra để viết tên lên trang vở mới?",opts:["Bút chì ✏️","Bút mực 🖊️","Thước kẻ 📏"],ans:"Bút chì ✏️"},{q:"Giờ ra chơi, bé thấy gì bay ngang qua bầu trời?",opts:["Một chiếc máy bay ✈️","Một con diều 🪁","Một đàn chim 🐦"],ans:"Một chiếc máy bay ✈️"},{q:"Bé ước sau này được làm gì?",opts:["Đi khắp nơi để khám phá thế giới 🌍","Làm phi công 👨‍✈️","Ở nhà chơi cả ngày 🎮"],ans:"Đi khắp nơi để khám phá thế giới 🌍"}]
 };
 function getComps(l){ var qs=[]; [l.comp,l.comp2,l.comp3].forEach(function(c){ if(c) qs.push(c); }); var extra=(typeof COMPX!=="undefined"&&COMPX[l.id])||[]; for(var i=0;i<extra.length&&qs.length<5;i++) qs.push(extra[i]); return qs.slice(0,5); }
-function compBlocks(l){ var qs=getComps(l); if(!qs.length) return ""; return qs.map(function(c,i){ return '<h4 class="qline"><span>'+(i+1)+'</span>'+c.q+'</h4><div class="opts stack" id="g3opts'+(i===0?"":(i+1))+'"></div>'; }).join(""); }
-function checkCompN(btn,n){ var qs=window._compQs||[]; var c=qs[n]; if(!c||btn.classList.contains("correct")) return;
- if(btn.textContent.trim()===c.ans){ btn.classList.add("correct"); logAnswer(true); window._compDone=window._compDone||{}; window._compDone[n]=true; var done=Object.keys(window._compDone).length;
-  if(done>=qs.length){ fb("Đọc hiểu đúng cả "+qs.length+" câu! Bé đọc bài văn dài rất giỏi! ⭐"); markGame(3); } else { fb("Đúng câu "+(n+1)+" rồi! Bé trả lời tiếp các câu còn lại để được sao nhé! ⭐"); } }
- else { btn.classList.add("wrong"); logAnswer(false); fb("Chưa đúng, bé đọc lại đoạn văn rồi tìm ý nhé 💪",false); } }
+/* Mot cau hoi mot luc: bai van o tren trong khung cuon rieng, cau hoi
+   va ba dap an o duoi, ca hai cung nam trong mot man hinh. Cham vao
+   so cau de nhay thang toi cau do; cau da dung duoc to xanh. */
+function renderComp(){
+ var box=document.getElementById("compBox"); if(!box) return;
+ var qs=window._compQs||[]; if(!qs.length){ box.innerHTML=""; return; }
+ var n=window._compIdx||0, c=qs[n], done=window._compDone||{}, bad=(window._compBad||{})[n]||{};
+ box.innerHTML='<div class="compnav"><span class="clabel">Câu</span>'
+  +qs.map(function(_,i){ return '<button class="qdot'+(i===n?" on":"")+(done[i]?" done":"")+'" onclick="goComp('+i+')" aria-label="Câu '+(i+1)+(done[i]?", đã đúng":"")+'">'+(done[i]?"✓":(i+1))+'</button>'; }).join("")
+  +'<span class="qmove"><button onclick="goComp('+(n-1)+')"'+(n?"":" disabled")+' aria-label="Câu trước">‹</button><button onclick="goComp('+(n+1)+')"'+(n<qs.length-1?"":" disabled")+' aria-label="Câu tiếp">›</button></span></div>'
+  +'<h4 class="qline"><span>'+(n+1)+'</span>'+c.q+'</h4>'
+  +'<div class="opts stack">'+window._compOrder[n].map(function(o){
+     var cls=done[n]&&o===c.ans?"correct":(bad[o]?"wrong":"");
+     return '<button class="'+cls+'" onclick="checkCompN(this,'+n+')">'+o+'</button>'; }).join("")+'</div>';
+}
+function goComp(i){ var qs=window._compQs||[]; if(i<0||i>=qs.length) return; window._compIdx=i; renderComp(); }
+function checkCompN(btn,n){ var qs=window._compQs||[]; var c=qs[n]; if(!c||(window._compDone||{})[n]) return;
+ var pick=btn.textContent.trim();
+ if(pick===c.ans){ logAnswer(true); window._compDone[n]=true; renderComp();
+  var done=Object.keys(window._compDone).length;
+  if(done>=qs.length){ fb("Đọc hiểu đúng cả "+qs.length+" câu! Bé đọc bài văn rất giỏi! ⭐"); markGame(3); return; }
+  fb("Đúng câu "+(n+1)+" rồi! Còn "+(qs.length-done)+" câu nữa ⭐");
+  /* tu sang cau chua lam tiep theo, be khong phai tu tim */
+  setTimeout(function(){
+   if(window._compIdx!==n) return;
+   for(var k=1;k<=qs.length;k++){ var j=(n+k)%qs.length; if(!window._compDone[j]){ goComp(j); return; } }
+  },850); }
+ else { window._compBad[n]=window._compBad[n]||{}; window._compBad[n][pick]=true; btn.classList.add("wrong"); logAnswer(false); fb("Chưa đúng, bé cuộn lại bài văn ở trên rồi tìm ý nhé 💪",false); } }
 /* ===== Tim loi sai ===== */
 var ERRPOOL=[
 {sent:"Bé đang hoc bài ở nhà.",wrong:"hoc",fix:"học",opts:["học","hóc","hộp"],why:"Đúng là: học (có dấu nặng)."},
@@ -1207,7 +1434,7 @@ var _errState={};
 function buildErrGame(prefix,gameNum){ var box=document.getElementById(prefix+"box"); if(!box) return; var list=shuffle(ERRPOOL).slice(0,5); _errState[prefix]={list:list,idx:0,solved:0,game:gameNum,step:1,e:list[0]}; renderErrCurrent(prefix); }
 function renderErrCurrent(prefix){ var box=document.getElementById(prefix+"box"); if(!box) return; var st=_errState[prefix]; if(!st) return; var e=st.e; var words=e.sent.split(" ");
  box.innerHTML='<p class="progline">📝 Câu '+(st.idx+1)+' / 5 &nbsp;•&nbsp; Đã sửa đúng: '+st.solved+' / 5 câu</p><div class="opts" style="margin-bottom:6px">'+words.map(function(w){return '<button style="font-size:21px;flex:0 1 auto" onclick="pickErrWord(\''+prefix+'\',this)">'+w+'</button>';}).join("")+'</div><div id="'+prefix+'fix"></div><button class="btn-white" style="margin-top:10px" onclick="buildErrGame(\''+prefix+'\','+st.game+')">🔄 Đổi bộ 5 câu khác</button>';
- speak("Câu "+(st.idx+1)+" trong năm câu. Tìm từ viết sai nhé"); }
+ if(box.offsetParent) speak("Câu "+(st.idx+1)+" trong năm câu. Tìm từ viết sai nhé"); }
 function pickErrWord(prefix,btn){ var st=_errState[prefix]; if(!st||st.step!==1) return; var w=btn.textContent.trim();
  if(w===st.e.wrong){ btn.classList.add("correct"); st.step=2; fb("Tìm đúng từ sai rồi! Giờ chọn cách sửa đúng nhé! 🔍"); speak("Đúng từ sai rồi! Chọn cách sửa đúng nhé");
   document.getElementById(prefix+"fix").innerHTML='<p style="font-weight:900;font-size:19px">Sửa “'+st.e.wrong+'” thành từ nào?</p><div class="opts">'+shuffle(st.e.opts.slice()).map(function(o){return '<button style="font-size:22px" onclick="pickErrFix(\''+prefix+'\',this)">'+o+'</button>';}).join("")+'</div>';
@@ -1217,9 +1444,15 @@ function pickErrFix(prefix,btn){ var st=_errState[prefix]; if(!st||st.step!==2) 
   if(st.solved>=5){ fb("Thám tử giỏi quá! Sửa đúng cả 5 câu rồi! "+st.e.why+" ⭐"); speak("Chúc mừng bé sửa đúng cả năm câu!"); markGame(st.game); var fx=document.getElementById(prefix+"fix"); if(fx) fx.innerHTML='<p style="font-weight:900;font-size:20px;text-align:center">🎉 Xong 5 / 5 câu! Bấm “Đổi bộ 5 câu khác” để luyện tiếp nhé!</p>'; }
   else { fb("Sửa đúng câu "+st.solved+" / 5 rồi! "+st.e.why+" ⭐ Sang câu tiếp theo nhé!"); speak("Sửa đúng rồi! Sang câu tiếp theo nhé"); setTimeout(function(){ st.idx++; st.e=st.list[st.idx]; st.step=1; renderErrCurrent(prefix); },1500); } }
  else { btn.classList.add("wrong"); logAnswer(false); fb("Chưa đúng cách sửa, bé chọn lại nhé 💪",false); } }
-function buildG3(){ var el=document.getElementById("g3opts"); if(!el||!curLesson)return;
- var _qs=getComps(curLesson);
- if(_qs.length){ window._compQs=_qs; window._compDone={}; _qs.forEach(function(c,i){ var elx=document.getElementById(i===0?"g3opts":"g3opts"+(i+1)); if(elx) elx.innerHTML=shuffle(c.opts.slice()).map(function(o){return '<button style="font-size:19px;line-height:1.3" onclick="checkCompN(this,'+i+')">'+o+'</button>';}).join(""); }); return; }
+function buildG3(){ if(!curLesson) return;
+ /* chi bai doc hieu moi co compBox; truoc day bai nghe-viet chinh ta
+    cung bi do dap an doc hieu vao o g3opts cua no */
+ if(document.getElementById("compBox")){
+  window._compQs=getComps(curLesson); window._compDone={}; window._compBad={}; window._compIdx=0;
+  window._compOrder=window._compQs.map(function(c){ return shuffle(c.opts.slice()); });
+  renderComp(); return;
+ }
+ var el=document.getElementById("g3opts"); if(!el) return;
  if(curLesson.q && !curLesson.comp){ /* fallthrough to emoji game */ }
  if(curLesson.dict){ var words=curLesson.sent.replace(".","").split(" "); window._g3seq=words; window._g3idx=0; document.getElementById("g3built").textContent=""; el.innerHTML=shuffle(words).map(function(w){return '<button onclick="pickDict(this,\''+w+'\')">'+w+'</button>';}).join(""); return; }
  if(curLesson.write||curLesson.story) return;
@@ -1248,6 +1481,7 @@ function sticks(n){ var s=""; for(var i=0;i<n;i++)s+="🟦"; return s||"—"; }
 function opts3(ans){ var set={}; set[ans]=true; while(Object.keys(set).length<3){ var v=ans+rnd(-3,3); if(v>=0) set[v]=true; } return shuffle(Object.keys(set).map(Number)); }
 var mathSet=[], mathIdx=0, mathSetDone=0;
 function renderMath(l){
+ clearSteps();
  document.getElementById("lessonTitle").textContent="Bài "+l.id+": "+l.t;
  document.getElementById("lessonTalk").textContent="Đề Toán có 10 bài, trong phạm vi 100 và chưa có nhớ. Gấu làm lần lượt nhé! 🧠";
  mathSet=[]; for(var i=0;i<10;i++){ mathSet.push(genQ(l,i+1)); } mathIdx=0; mathSetDone=0;
@@ -1404,6 +1638,9 @@ if(isInstalled()){var _ib=document.getElementById("btnInstall3"); if(_ib)_ib.tex
 function doInstall(){ if(deferredPrompt){ var fn=deferredPrompt["pro"+"mpt"]; if(typeof fn==="function"){ fn.call(deferredPrompt); deferredPrompt.userChoice.then(function(){deferredPrompt=null;}); } else showInstallGuide(); } else showInstallGuide(); }
 function showInstallGuide(){ showModal('<h2>📲 Cách cài app trên Android</h2><ol><li>Mở trang này bằng <b>Chrome</b> trên điện thoại Android</li><li>Bấm dấu <b>⋮</b> ở góc phải trên</li><li>Chọn <b>Thêm vào màn hình chính</b> hoặc <b>Cài đặt ứng dụng</b></li><li>Bấm <b>Cài đặt / Thêm</b> là xong – app có icon riêng, mở toàn màn hình 🎉</li></ol><button class="btn-orange" onclick="closeModal()">Đã hiểu 👍</button>'); }
 document.getElementById("btnInstall3").onclick=doInstall;
+/* manifest via blob */
+try{ var manifest={name:"Tiếng Việt và Toán Lớp 1 Cho Bé",short_name:"Bé Lớp 1",start_url:".",display:"standalone",background_color:"#FFF7E8",theme_color:"#FF8A3D",icons:[{src:"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🐻‍❄️</text></svg>",sizes:"192x192",type:"image/svg+xml"},{src:"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🐻‍❄️</text></svg>",sizes:"512x512",type:"image/svg+xml"}]};
+ var link=document.createElement("link"); link.rel="manifest"; link.href=URL.createObjectURL(new Blob([JSON.stringify(manifest)],{type:"application/json"})); document.head.appendChild(link);}catch(e){}
 /* ============ LUYEN CHINH TA – 6 cap de nham + tham tu tim loi sai ============ */
 /* Khung dang bai theo tai lieu chinh ta (ly thuyet + bai tap 6 dang), viet lai toan bo bang tu quen thuoc lop 1.
    SUA 2 LOI CUA TAI LIEU GOC: "nhe nhang" la tu DUNG, "khep nep" la tu DUNG – khong dua vao app nhu tu sai.
@@ -1476,29 +1713,319 @@ var SPELLGAMES=[
 {e:"👀",w:"Bé _iêng đầu nhìn bạn",opts:["ng","ngh"],ans:"ngh",word:"nghiêng đầu"},
 {e:"💭",w:"Bé _ĩ một lúc",opts:["ng","ngh"],ans:"ngh",word:"nghĩ"}]}
 ];
-/* Doan van tham tu: DUNG 5 loi sai tron 6 cap (dem khop: xang, nam, trao, do, ngi) */
-var DETSENTS=[
-[{d:"Buổi"},{d:"xáng,",w:"xáng",fix:"sáng"},{d:"bé"},{d:"dậy"},{d:"sớm"},{d:"để"},{d:"đi"},{d:"học."}],
-[{d:"Mẹ"},{d:"nàm",w:"nàm",fix:"làm"},{d:"xôi"},{d:"thơm"},{d:"cho"},{d:"bé"},{d:"ăn"},{d:"sáng."}],
-[{d:"Bé"},{d:"trào",w:"trào",fix:"chào"},{d:"cô"},{d:"giáo"},{d:"khi"},{d:"đến"},{d:"lớp."}],
-[{d:"Giờ"},{d:"ra"},{d:"chơi,"},{d:"dó",w:"dó",fix:"gió"},{d:"mát"},{d:"thổi"},{d:"qua"},{d:"sân"},{d:"trường."}],
-[{d:"Chơi"},{d:"xong,"},{d:"bé"},{d:"vào"},{d:"lớp"},{d:"ngỉ",w:"ngỉ",fix:"nghỉ"},{d:"một"},{d:"lát"},{d:"rồi"},{d:"học"},{d:"tiếp."}]
+/* Ngan hang cau bo sung: moi tro cu len 24-26 cau, moi luot boc 10 cau
+   ngau nhien nen choi lai khong trung het. Tu lay quanh nha, truong va
+   que ba; dap an sai la loi be lop 1 hay viet that, ke ca tu co that
+   nhung sai ngu canh (ban/bang, sua/sua, chuyen/truyen). */
+var SPELLMORE={
+ln:[
+{e:"🎩",p:"Chiếc ___ lá che nắng cho bà.",opts:["nón","lón"],ans:"nón",word:"nón lá"},
+{e:"💧",p:"Bé uống ___ lọc sau giờ chơi.",opts:["nước","lước"],ans:"nước",word:"nước lọc"},
+{e:"🌸",p:"Hoa hồng đã ___ rực rỡ.",opts:["nở","lở"],ans:"nở",word:"hoa nở"},
+{e:"🐔",p:"Bà ___ mấy con gà trong sân.",opts:["nuôi","luôi"],ans:"nuôi",word:"nuôi gà"},
+{e:"🌾",p:"Cánh đồng ___ chín vàng.",opts:["lúa","núa"],ans:"lúa",word:"đồng lúa"},
+{e:"⛰️",p:"Ngọn ___ cao ở quê bà.",opts:["núi","lúi"],ans:"núi",word:"ngọn núi"},
+{e:"☀️",p:"Hôm nay trời rất ___, bé đội mũ.",opts:["nóng","lóng"],ans:"nóng",word:"trời nóng"},
+{e:"🎒",p:"Bé ___ vở ra để viết bài.",opts:["lấy","nấy"],ans:"lấy",word:"lấy vở"},
+{e:"🏫",w:"_ớp học của bé",opts:["l","n"],ans:"l",word:"lớp học"},
+{e:"🧣",w:"Trời _ạnh, bé mặc áo ấm",opts:["l","n"],ans:"l",word:"trời lạnh"},
+{e:"✍️",w:"Bé _uyện chữ mỗi tối",opts:["l","n"],ans:"l",word:"luyện chữ"},
+{e:"😄",w:"_ụ cười của bé",opts:["l","n"],ans:"n",word:"nụ cười"},
+{e:"✏️",w:"Bé _ắn nót viết từng chữ",opts:["l","n"],ans:"n",word:"nắn nót"},
+{e:"🙏",w:"Bé _ễ phép với thầy cô",opts:["l","n"],ans:"l",word:"lễ phép"},
+{e:"📅",w:"Tờ _ịch treo trên tường",opts:["l","n"],ans:"l",word:"tờ lịch"},
+{e:"🏡",w:"_àng quê yên bình",opts:["l","n"],ans:"l",word:"làng quê"}],
+chtr:[
+{e:"🛒",p:"Mẹ đi ___ mua rau xanh.",opts:["chợ","trợ"],ans:"chợ",word:"đi chợ"},
+{e:"🏫",p:"Bé đến ___ học đúng giờ.",opts:["trường","chường"],ans:"trường",word:"trường học"},
+{e:"📖",p:"Bà kể câu ___ cổ tích cho bé.",opts:["chuyện","truyện"],ans:"chuyện",word:"câu chuyện"},
+{e:"📚",p:"Bé mượn ___ tranh ở thư viện.",opts:["truyện","chuyện"],ans:"truyện",word:"truyện tranh"},
+{e:"🐃",p:"Con ___ cày ngoài đồng.",opts:["trâu","châu"],ans:"trâu",word:"con trâu"},
+{e:"😴",p:"Buổi ___ bé ngủ một lát.",opts:["trưa","chưa"],ans:"trưa",word:"buổi trưa"},
+{e:"🔔",p:"Tiếng ___ trường vang lên.",opts:["trống","chống"],ans:"trống",word:"trống trường"},
+{e:"📓",p:"Bé viết vào ___ vở mới.",opts:["trang","chang"],ans:"trang",word:"trang vở"},
+{e:"🐭",p:"Con ___ nhỏ chạy trốn vào hang.",opts:["chuột","truột"],ans:"chuột",word:"con chuột"},
+{e:"🚪",p:"Bé ___ mẹ ở cổng trường.",opts:["chờ","trờ"],ans:"chờ",word:"chờ mẹ"},
+{e:"🍎",w:"_ái cây chín trong vườn",opts:["ch","tr"],ans:"tr",word:"trái cây"},
+{e:"🍌",w:"_uối chín vàng thơm",opts:["ch","tr"],ans:"ch",word:"chuối chín"},
+{e:"👧",w:"_ị gái của bé",opts:["ch","tr"],ans:"ch",word:"chị gái"},
+{e:"🦶",w:"Đôi _ân chạy nhanh",opts:["ch","tr"],ans:"ch",word:"đôi chân"},
+{e:"🛏️",w:"_ăn ấm đắp khi ngủ",opts:["ch","tr"],ans:"ch",word:"chăn ấm"},
+{e:"❄️",w:"_ắng tinh như tuyết",opts:["ch","tr"],ans:"tr",word:"trắng tinh"}],
+sx:[
+{e:"🏫",p:"Bé chơi ở ___ trường.",opts:["sân","xân"],ans:"sân",word:"sân trường"},
+{e:"☀️",p:"Bầu trời ___ trong, không một gợn mây.",opts:["xanh","sanh"],ans:"xanh",word:"trời xanh"},
+{e:"⏰",p:"Bé dậy ___ để đi học.",opts:["sớm","xớm"],ans:"sớm",word:"dậy sớm"},
+{e:"🧹",p:"Lớp của bé rất ___ sẽ.",opts:["sạch","xạch"],ans:"sạch",word:"sạch sẽ"},
+{e:"🥭",p:"Mẹ mua ___ chín ngọt.",opts:["xoài","soài"],ans:"xoài",word:"xoài chín"},
+{e:"🎒",p:"Bé là học ___ lớp một.",opts:["sinh","xinh"],ans:"sinh",word:"học sinh"},
+{e:"👶",p:"Em bé nhà bên rất ___.",opts:["xinh","sinh"],ans:"xinh",word:"xinh xắn"},
+{e:"🎒",p:"Bé ___ cặp giúp bạn.",opts:["xách","sách"],ans:"xách",word:"xách cặp"},
+{e:"🏘️",p:"Cả ___ cùng nhau đón Tết.",opts:["xóm","sóm"],ans:"xóm",word:"xóm làng"},
+{e:"🖼️",p:"Bé ___ tranh cùng các bạn.",opts:["xem","sem"],ans:"xem",word:"xem tranh"},
+{e:"🚲",w:"_e đạp của bé",opts:["s","x"],ans:"x",word:"xe đạp"},
+{e:"🌸",w:"Mùa _uân hoa nở",opts:["s","x"],ans:"x",word:"mùa xuân"},
+{e:"🐦",w:"Chim _ẻ nhảy nhót trên cành",opts:["s","x"],ans:"s",word:"chim sẻ"},
+{e:"💧",w:"Dòng _uối mát trong",opts:["s","x"],ans:"s",word:"dòng suối"},
+{e:"🌊",w:"_óng biển vỗ bờ",opts:["s","x"],ans:"s",word:"sóng biển"},
+{e:"🔟",w:"Con _ố mười",opts:["s","x"],ans:"s",word:"số mười"}],
+rdgi:[
+{e:"🥬",p:"Mẹ mua ___ xanh ở chợ.",opts:["rau","dau","giau"],ans:"rau",word:"rau xanh"},
+{e:"🌅",p:"Bé ___ sớm mỗi ngày.",opts:["dậy","rậy","giậy"],ans:"dậy",word:"dậy sớm"},
+{e:"👩‍🏫",p:"Cô ___ khen bé ngoan.",opts:["giáo","dáo","ráo"],ans:"giáo",word:"cô giáo"},
+{e:"👟",p:"Đôi ___ mới của bé.",opts:["dép","rép","giép"],ans:"dép",word:"đôi dép"},
+{e:"🤝",p:"Bé ___ bạn xếp sách vở.",opts:["giúp","dúp","rúp"],ans:"giúp",word:"giúp bạn"},
+{e:"📄",p:"Tờ ___ trắng để bé vẽ.",opts:["giấy","dấy","rấy"],ans:"giấy",word:"tờ giấy"},
+{e:"🧹",p:"Bé ___ bàn học gọn gàng.",opts:["dọn","rọn","giọn"],ans:"dọn",word:"dọn bàn"},
+{e:"🛏️",p:"Chiếc ___ ấm của bé.",opts:["giường","dường","rường"],ans:"giường",word:"chiếc giường"},
+{e:"🍉",p:"Quả ___ hấu đỏ ngọt.",opts:["dưa","rưa","giưa"],ans:"dưa",word:"dưa hấu"},
+{e:"🏅",p:"Bé học rất ___ và chăm chỉ.",opts:["giỏi","dỏi","rỏi"],ans:"giỏi",word:"học giỏi"},
+{e:"🌳",p:"Bé ngồi ___ bóng cây bàng.",opts:["dưới","rưới","giới"],ans:"dưới",word:"dưới bóng cây"},
+{e:"🧼",w:"Bé _ửa tay sạch sẽ",opts:["r","d","gi"],ans:"r",word:"rửa tay"},
+{e:"🌲",w:"_ừng xanh mát rượi",opts:["r","d","gi"],ans:"r",word:"rừng xanh"},
+{e:"🐢",w:"Con _ùa bơi chậm rãi",opts:["r","d","gi"],ans:"r",word:"con rùa"},
+{e:"🍂",w:"Lá vàng _ơi xuống sân",opts:["r","d","gi"],ans:"r",word:"lá rơi"},
+{e:"🪥",w:"Bé đánh _ăng mỗi tối",opts:["r","d","gi"],ans:"r",word:"đánh răng"}],
+ggh:[
+{e:"🧑‍🤝‍🧑",w:"Bé _ặp bạn ở cổng trường",opts:["g","gh"],ans:"g",word:"gặp bạn"},
+{e:"🍚",w:"Hạt _ạo trắng thơm",opts:["g","gh"],ans:"g",word:"hạt gạo"},
+{e:"🛏️",w:"_ối êm để bé ngủ",opts:["g","gh"],ans:"g",word:"gối êm"},
+{e:"📚",w:"_óc học tập của bé",opts:["g","gh"],ans:"g",word:"góc học tập"},
+{e:"📣",w:"Bé _ọi mẹ ra sân",opts:["g","gh"],ans:"g",word:"gọi mẹ"},
+{e:"🪑",w:"_ế đá ngoài sân trường",opts:["g","gh"],ans:"gh",word:"ghế đá"},
+{e:"👕",w:"Bé _ấp quần áo gọn gàng",opts:["g","gh"],ans:"g",word:"gấp quần áo"},
+{e:"🪞",w:"Chiếc _ương sáng",opts:["g","gh"],ans:"g",word:"chiếc gương"},
+{e:"🧺",w:"Bà _ánh rau ra chợ",opts:["g","gh"],ans:"g",word:"gánh rau"},
+{e:"🌳",w:"_ần nhà bé có công viên",opts:["g","gh"],ans:"g",word:"gần nhà"},
+{e:"🤲",w:"Bé _ì chặt tay mẹ",opts:["g","gh"],ans:"gh",word:"ghì chặt"},
+{e:"🫚",w:"Củ _ừng cay nồng",opts:["g","gh"],ans:"g",word:"củ gừng"},
+{e:"✂️",w:"Bé _ép hai mảnh giấy",opts:["g","gh"],ans:"gh",word:"ghép giấy"},
+{e:"🎁",w:"Bé _ói quà cho bạn",opts:["g","gh"],ans:"g",word:"gói quà"},
+{e:"❤️",w:"Bé chẳng _ét bạn nào",opts:["g","gh"],ans:"gh",word:"không ghét ai"},
+{e:"✍️",w:"Bé _i chép bài học",opts:["g","gh"],ans:"gh",word:"ghi chép"}],
+ngngh:[
+{e:"🐴",w:"Con _ựa chạy rất nhanh",opts:["ng","ngh"],ans:"ng",word:"con ngựa"},
+{e:"📅",w:"_ày mai bé đi học",opts:["ng","ngh"],ans:"ng",word:"ngày mai"},
+{e:"🌳",w:"_oài sân có cây bàng",opts:["ng","ngh"],ans:"ng",word:"ngoài sân"},
+{e:"✋",w:"_ón tay nhỏ của bé",opts:["ng","ngh"],ans:"ng",word:"ngón tay"},
+{e:"🐃",w:"Con _é theo mẹ ra đồng",opts:["ng","ngh"],ans:"ngh",word:"con nghé"},
+{e:"⛰️",w:"_ọn núi cao chót vót",opts:["ng","ngh"],ans:"ng",word:"ngọn núi"},
+{e:"👀",w:"Bé _ước nhìn bầu trời",opts:["ng","ngh"],ans:"ng",word:"ngước nhìn"},
+{e:"🏖️",w:"_ỉ hè bé được về quê",opts:["ng","ngh"],ans:"ngh",word:"nghỉ hè"},
+{e:"🪿",w:"Con _ỗng kêu thật to",opts:["ng","ngh"],ans:"ng",word:"con ngỗng"},
+{e:"👂",w:"Bé _e lời cô giáo",opts:["ng","ngh"],ans:"ngh",word:"nghe lời"},
+{e:"💎",w:"Viên _ọc sáng lấp lánh",opts:["ng","ngh"],ans:"ng",word:"viên ngọc"},
+{e:"🇻🇳",w:"_iêm trang chào cờ",opts:["ng","ngh"],ans:"ngh",word:"nghiêm trang"},
+{e:"🤫",w:"Bé không _ịch trong giờ học",opts:["ng","ngh"],ans:"ngh",word:"không nghịch"},
+{e:"💧",w:"_uồn nước trong mát",opts:["ng","ngh"],ans:"ng",word:"nguồn nước"}]
+};
+SPELLGAMES.forEach(function(g){ if(SPELLMORE[g.id]) g.qs=g.qs.concat(SPELLMORE[g.id]); });
+
+/* Sau tro moi: ba quy tac cung (c/k/q), dau thanh, van doi, am cuoi va
+   viet hoa - dung nhung cho be lop 1 hay sai nhat khi viet chinh ta. */
+SPELLGAMES.push(
+{id:"ckq",ic:"👑",title:"Trò 7: Điền c, k hay qu",gold:true,rule:"👑 QUY TẮC VÀNG: <b>k</b> chỉ đứng trước <b>i, e, ê</b> (kính, kẹo, kể). <b>qu</b> luôn đi liền nhau (quả, quê). Còn lại thì viết <b>c</b> (cặp, cửa, cười).",qs:[
+{e:"🐟",w:"_á vàng bơi trong bể",opts:["c","k","qu"],ans:"c",word:"cá vàng"},
+{e:"👓",w:"_ính đeo mắt của ông",opts:["c","k","qu"],ans:"k",word:"cái kính"},
+{e:"🍬",w:"_ẹo ngọt mẹ mua",opts:["c","k","qu"],ans:"k",word:"kẹo ngọt"},
+{e:"📖",w:"Bà _ể chuyện cho bé",opts:["c","k","qu"],ans:"k",word:"kể chuyện"},
+{e:"🪟",w:"_ửa sổ lớp học",opts:["c","k","qu"],ans:"c",word:"cửa sổ"},
+{e:"🍊",w:"_ả cam chín mọng",opts:["c","k","qu"],ans:"qu",word:"quả cam"},
+{e:"🏡",w:"_ê hương của bé",opts:["c","k","qu"],ans:"qu",word:"quê hương"},
+{e:"🐶",w:"_on chó nhỏ chạy theo bé",opts:["c","k","qu"],ans:"c",word:"con chó"},
+{e:"🎒",w:"Chiếc _ặp sách mới",opts:["c","k","qu"],ans:"c",word:"cặp sách"},
+{e:"📏",w:"Bé _ẻ vở bằng thước",opts:["c","k","qu"],ans:"k",word:"kẻ vở"},
+{e:"🪭",w:"_ạt giấy mát rượi",opts:["c","k","qu"],ans:"qu",word:"quạt giấy"},
+{e:"👕",w:"_ần áo gọn gàng",opts:["c","k","qu"],ans:"qu",word:"quần áo"},
+{e:"🌳",w:"_ây bàng ở sân trường",opts:["c","k","qu"],ans:"c",word:"cây bàng"},
+{e:"😄",w:"Bé _ười thật tươi",opts:["c","k","qu"],ans:"c",word:"cười tươi"},
+{e:"🍊",w:"Trái _ýt ngọt lịm",opts:["c","k","qu"],ans:"qu",word:"trái quýt"},
+{e:"🍠",w:"_ủ khoai lang nướng",opts:["c","k","qu"],ans:"c",word:"củ khoai"},
+{e:"🪁",w:"Đôi _ánh diều bay cao",opts:["c","k","qu"],ans:"c",word:"cánh diều"},
+{e:"🌀",w:"Chong chóng _ay tít",opts:["c","k","qu"],ans:"qu",word:"quay tít"},
+{e:"🕐",w:"_im đồng hồ chỉ bảy giờ",opts:["c","k","qu"],ans:"k",word:"kim đồng hồ"},
+{e:"🧺",w:"Khu vườn _ủa bà",opts:["c","k","qu"],ans:"c",word:"của bà"}]},
+{id:"hoinga",ic:"🎵",title:"Trò 8: Dấu hỏi hay dấu ngã",rule:"💡 Mẹo nhớ: Dấu <b>hỏi</b> như cái móc câu, giọng đi xuống rồi lên (hỏi, nhỏ, mở). Dấu <b>ngã</b> như làn sóng, giọng gãy ở giữa (sữa, chữ, bữa). Cẩn thận nhé: <b>sữa</b> để uống, <b>sửa</b> là sửa bài!",qs:[
+{e:"❓",p:"Bé ___ cô giáo khi chưa hiểu bài.",opts:["hỏi","hõi"],ans:"hỏi",word:"hỏi cô"},
+{e:"👶",p:"Em bé còn rất ___.",opts:["nhỏ","nhõ"],ans:"nhỏ",word:"nhỏ"},
+{e:"🥛",p:"Bé uống ___ mỗi buổi sáng.",opts:["sữa","sửa"],ans:"sữa",word:"uống sữa"},
+{e:"🪟",p:"Mẹ ___ cửa sổ cho thoáng.",opts:["mở","mỡ"],ans:"mở",word:"mở cửa"},
+{e:"🌅",p:"___ sáng, bé dậy thật sớm.",opts:["Buổi","Buỗi"],ans:"Buổi",word:"buổi sáng"},
+{e:"✍️",p:"Bé viết ___ rất đẹp.",opts:["chữ","chử"],ans:"chữ",word:"viết chữ"},
+{e:"🧢",p:"Bé đội ___ khi ra nắng.",opts:["mũ","mủ"],ans:"mũ",word:"đội mũ"},
+{e:"🎨",p:"Bé ___ tranh tặng mẹ.",opts:["vẽ","vẻ"],ans:"vẽ",word:"vẽ tranh"},
+{e:"🍎",p:"Quả táo ___ và ngọt.",opts:["đỏ","đõ"],ans:"đỏ",word:"táo đỏ"},
+{e:"📓",p:"Bé ___ vở sạch đẹp.",opts:["giữ","giử"],ans:"giữ",word:"giữ vở"},
+{e:"😴",p:"Bé ___ ngon cả đêm.",opts:["ngủ","ngũ"],ans:"ngủ",word:"ngủ ngon"},
+{e:"🍚",p:"___ cơm tối, cả nhà quây quần.",opts:["Bữa","Bửa"],ans:"Bữa",word:"bữa cơm"},
+{e:"💡",p:"Bé ___ bài rất nhanh.",opts:["hiểu","hiễu"],ans:"hiểu",word:"hiểu bài"},
+{e:"🌊",p:"Dòng sông ___ êm đềm.",opts:["chảy","chãy"],ans:"chảy",word:"sông chảy"},
+{e:"🏡",p:"Ngày mai bé ___ được về quê.",opts:["sẽ","sẻ"],ans:"sẽ",word:"sẽ về quê"},
+{e:"🧑‍🤝‍🧑",p:"Bạn An ___ học rất chăm.",opts:["cũng","củng"],ans:"cũng",word:"cũng"},
+{e:"📅",p:"___ ngày bé đọc một câu chuyện.",opts:["Mỗi","Mổi"],ans:"Mỗi",word:"mỗi ngày"},
+{e:"🤾",p:"Bé ___ dây rất giỏi.",opts:["nhảy","nhãy"],ans:"nhảy",word:"nhảy dây"},
+{e:"🗣️",p:"Cô giảng bài rất ___, cả lớp đều hiểu.",opts:["rõ","rỏ"],ans:"rõ",word:"rõ ràng"},
+{e:"🍰",p:"Bé xin thêm ___ một miếng bánh.",opts:["nữa","nửa"],ans:"nữa",word:"thêm nữa"},
+{e:"💪",p:"Bé tập thể dục cho ___ mạnh.",opts:["khỏe","khõe"],ans:"khỏe",word:"khỏe mạnh"},
+{e:"🧒",p:"___ em trong xóm cùng chơi vui.",opts:["Trẻ","Trẽ"],ans:"Trẻ",word:"trẻ em"}]},
+{id:"ieye",ic:"🪁",title:"Trò 9: Vần iê hay yê",gold:true,rule:"👑 QUY TẮC VÀNG: Tiếng <b>bắt đầu bằng phụ âm</b> thì viết <b>iê</b> (tiếng, biển, kiến). Tiếng <b>không có phụ âm đầu</b> thì viết <b>yê</b> (yêu, yên, yến).",qs:[
+{e:"🎤",p:"Bé cất ___ hát trong trẻo.",opts:["tiếng","tyếng"],ans:"tiếng",word:"tiếng hát"},
+{e:"❤️",p:"Bé ___ thương cả gia đình.",opts:["yêu","iêu"],ans:"yêu",word:"yêu thương"},
+{e:"🏡",p:"Làng quê của bà rất ___ bình.",opts:["yên","iên"],ans:"yên",word:"yên bình"},
+{e:"🏖️",p:"Bé ra ___ chơi cát với anh.",opts:["biển","byển"],ans:"biển",word:"bãi biển"},
+{e:"🐜",p:"Con ___ chăm chỉ tha mồi.",opts:["kiến","kyến"],ans:"kiến",word:"con kiến"},
+{e:"🐦",p:"Đàn chim ___ bay lượn trên trời.",opts:["yến","iến"],ans:"yến",word:"chim yến"},
+{e:"🪁",p:"Chiếc ___ giấy bay thật cao.",opts:["diều","dyều"],ans:"diều",word:"con diều"},
+{e:"🍰",p:"Bé ăn ___ bánh nhỏ.",opts:["miếng","myếng"],ans:"miếng",word:"miếng bánh"},
+{e:"🥁",p:"Cái ___ kêu vang ngày hội.",opts:["chiêng","chyêng"],ans:"chiêng",word:"cái chiêng"},
+{e:"🤫",p:"Cả lớp ___ lặng nghe cô giảng.",opts:["yên","iên"],ans:"yên",word:"yên lặng"},
+{e:"✍️",p:"Bé ___ chữ nắn nót.",opts:["viết","vyết"],ans:"viết",word:"viết chữ"},
+{e:"🌸",p:"Bạn Lan rất ___ lành.",opts:["hiền","hyền"],ans:"hiền",word:"hiền lành"},
+{e:"🧧",p:"Ông mừng ___ lì xì cho bé.",opts:["tiền","tyền"],ans:"tiền",word:"tiền lì xì"},
+{e:"👩‍🏫",p:"Bé ___ quý thầy cô giáo.",opts:["yêu","iêu"],ans:"yêu",word:"yêu quý"},
+{e:"💧",p:"___ nước đầu làng trong mát.",opts:["Giếng","Gyếng"],ans:"Giếng",word:"giếng nước"},
+{e:"🐝",p:"Bé ___ năng học tập mỗi ngày.",opts:["siêng","syêng"],ans:"siêng",word:"siêng năng"},
+{e:"🌙",p:"Đêm khuya, xóm nhỏ ___ tĩnh.",opts:["yên","iên"],ans:"yên",word:"yên tĩnh"},
+{e:"🦋",p:"Sâu nhỏ ___ thành bướm đẹp.",opts:["biến","byến"],ans:"biến",word:"biến thành bướm"},
+{e:"🎉",p:"Cả lớp mở bữa ___ nhỏ.",opts:["tiệc","tyệc"],ans:"tiệc",word:"bữa tiệc"},
+{e:"💼",p:"Bố đi làm công ___ ở xa.",opts:["việc","vyệc"],ans:"việc",word:"công việc"},
+{e:"🎒",p:"___ cặp sách của bé màu xanh.",opts:["Chiếc","Chyếc"],ans:"Chiếc",word:"chiếc cặp"}]},
+{id:"uauo",ic:"🌧️",title:"Trò 10: Vần ua, uô hay ưa",rule:"💡 Mẹo nhớ: Có âm cuối phía sau thì viết <b>uô</b> (uống, muốn, ruộng). Không có âm cuối thì viết <b>ua</b> hoặc <b>ưa</b> (mua, của, mưa, trưa). Nhớ cặp hay nhầm: <b>cửa sổ</b> nhưng <b>của bé</b>!",qs:[
+{e:"🌧️",p:"Trời đổ ___ to, bé mặc áo mưa.",opts:["mưa","mua"],ans:"mưa",word:"trời mưa"},
+{e:"📓",p:"Mẹ ___ cho bé quyển vở mới.",opts:["mua","mưa"],ans:"mua",word:"mua vở"},
+{e:"💧",p:"Bé ___ nước sau khi chạy.",opts:["uống","ướng"],ans:"uống",word:"uống nước"},
+{e:"😴",p:"Buổi ___ bé ngủ một lát.",opts:["trưa","trua"],ans:"trưa",word:"buổi trưa"},
+{e:"🌾",p:"Cánh đồng ___ xanh mướt.",opts:["ruộng","rượng"],ans:"ruộng",word:"đồng ruộng"},
+{e:"⬜",p:"Chiếc bàn hình ___.",opts:["vuông","vương"],ans:"vuông",word:"hình vuông"},
+{e:"🥥",p:"Quả ___ ngọt và mát.",opts:["dừa","dùa"],ans:"dừa",word:"quả dừa"},
+{e:"🎡",p:"Bé ___ được đi công viên.",opts:["muốn","mứn"],ans:"muốn",word:"mong muốn"},
+{e:"🦀",p:"Con ___ bò ngang trên cát.",opts:["cua","cưa"],ans:"cua",word:"con cua"},
+{e:"🏫",p:"Mẹ ___ bé đến trường.",opts:["đưa","dua"],ans:"đưa",word:"đưa đến trường"},
+{e:"🌺",p:"___ hè, hoa phượng nở đỏ rực.",opts:["Mùa","Mừa"],ans:"Mùa",word:"mùa hè"},
+{e:"🪜",p:"Bé đi ___ cầu thang cẩn thận.",opts:["xuống","xướng"],ans:"xuống",word:"đi xuống"},
+{e:"🪰",p:"Con ___ chuồn bay thấp.",opts:["chuồn","chườn"],ans:"chuồn",word:"chuồn chuồn"},
+{e:"🍚",p:"Bé ___ ăn cơm, bụng còn đói.",opts:["chưa","chua"],ans:"chưa",word:"chưa ăn"},
+{e:"🪟",p:"___ sổ lớp học mở rộng.",opts:["Cửa","Của"],ans:"Cửa",word:"cửa sổ"},
+{e:"📓",p:"Quyển vở này là ___ bé.",opts:["của","cửa"],ans:"của",word:"của bé"},
+{e:"⛩️",p:"Ngôi ___ cổ ở đầu làng.",opts:["chùa","chừa"],ans:"chùa",word:"ngôi chùa"},
+{e:"🌹",p:"___ hoa hồng nở rực rỡ.",opts:["Luống","Lướng"],ans:"Luống",word:"luống hoa"},
+{e:"🥱",p:"Bé ___ ngủ rồi, mắt díu lại.",opts:["buồn","bườn"],ans:"buồn",word:"buồn ngủ"},
+{e:"💧",p:"___ nước trong mát chảy từ núi.",opts:["Nguồn","Ngườn"],ans:"Nguồn",word:"nguồn nước"}]},
+{id:"anang",ic:"🌳",title:"Trò 11: Vần an/ang, at/ac",rule:"💡 Mẹo nhớ: Đọc chậm và nghe âm cuối nhé — <b>-n, -t</b> khép miệng nhẹ (bàn, hát), <b>-ng, -c</b> vang ở cổ họng (bàng, nhạc). Cặp hay nhầm nhất: cái <b>bàn</b> học, cây <b>bàng</b> ngoài sân!",qs:[
+{e:"🪑",p:"Bé ngồi vào ___ học.",opts:["bàn","bàng"],ans:"bàn",word:"bàn học"},
+{e:"🌳",p:"Cây ___ tỏa bóng mát sân trường.",opts:["bàng","bàn"],ans:"bàng",word:"cây bàng"},
+{e:"🧑‍🤝‍🧑",p:"___ của bé rất tốt bụng.",opts:["Bạn","Bạng"],ans:"Bạn",word:"bạn tốt"},
+{e:"🌅",p:"Buổi ___ trời trong xanh.",opts:["sáng","sán"],ans:"sáng",word:"buổi sáng"},
+{e:"🎤",p:"Bé ___ bài hát thật hay.",opts:["hát","hác"],ans:"hát",word:"hát hay"},
+{e:"🩺",p:"___ sĩ khám bệnh cho bé.",opts:["Bác","Bát"],ans:"Bác",word:"bác sĩ"},
+{e:"🍚",p:"Chiếc ___ đựng cơm nóng.",opts:["bát","bác"],ans:"bát",word:"chiếc bát"},
+{e:"🏖️",p:"Bé chơi ___ ở bãi biển.",opts:["cát","các"],ans:"cát",word:"cát trắng"},
+{e:"🧒",p:"___ bạn cùng chơi rất vui.",opts:["Các","Cát"],ans:"Các",word:"các bạn"},
+{e:"🏡",p:"___ quê của bé yên bình.",opts:["Làng","Làn"],ans:"Làng",word:"làng quê"},
+{e:"🌸",p:"Hoa ___ tím thơm dịu.",opts:["lan","lang"],ans:"lan",word:"hoa lan"},
+{e:"🍃",p:"Gió ___ thổi qua khu vườn.",opts:["mát","mác"],ans:"mát",word:"gió mát"},
+{e:"🎵",p:"Bé nghe ___ vui nhộn.",opts:["nhạc","nhạt"],ans:"nhạc",word:"âm nhạc"},
+{e:"🌲",p:"___ cây xanh bên con đường.",opts:["Hàng","Hàn"],ans:"Hàng",word:"hàng cây"},
+{e:"✏️",p:"Bé ___ học bài chăm chỉ.",opts:["đang","đan"],ans:"đang",word:"đang học"},
+{e:"🤝",p:"Bé giúp bạn ___ khi bạn gặp khó.",opts:["khác","khát"],ans:"khác",word:"bạn khác"},
+{e:"💧",p:"Bé ___ nước sau khi chạy xa.",opts:["khát","khác"],ans:"khát",word:"khát nước"},
+{e:"📓",p:"___ vở trắng tinh, bé viết nắn nót.",opts:["Trang","Tran"],ans:"Trang",word:"trang vở"}]},
+{id:"viethoa",ic:"🔠",title:"Trò 12: Viết hoa và dấu câu",rule:"💡 Mẹo nhớ: Đầu câu và tên riêng của người, của nơi chốn phải viết <b>HOA</b>. Câu hỏi kết thúc bằng dấu <b>?</b>, câu reo vui bằng dấu <b>!</b>, câu kể bằng dấu <b>.</b>",qs:[
+{e:"🌅",p:"___ nay bé đi học sớm.",opts:["Hôm","hôm"],ans:"Hôm",word:"Hôm nay (đầu câu)"},
+{e:"👧",p:"Bạn của bé tên là ___.",opts:["Lan","lan"],ans:"Lan",word:"tên Lan"},
+{e:"🇻🇳",p:"Đất nước của bé là ___ Nam.",opts:["Việt","việt"],ans:"Việt",word:"Việt Nam"},
+{e:"❓",p:"Ngày mai bé học gì___",opts:["?",".","!"],ans:"?",word:"câu hỏi dùng dấu ?"},
+{e:"🎉",p:"Bé vui quá___",opts:["!",".","?"],ans:"!",word:"câu reo vui dùng dấu !"},
+{e:"📖",p:"Bé đọc sách mỗi tối___",opts:[".","?","!"],ans:".",word:"câu kể dùng dấu ."},
+{e:"👩‍🏫",p:"Cô giáo của bé tên là ___.",opts:["Mai","mai"],ans:"Mai",word:"cô Mai"},
+{e:"🌊",p:"Dòng sông ___ chảy qua quê bé.",opts:["Hồng","hồng"],ans:"Hồng",word:"sông Hồng"},
+{e:"❓",p:"Mẹ hỏi: Con đã làm bài chưa___",opts:["?",".","!"],ans:"?",word:"câu hỏi dùng dấu ?"},
+{e:"🌸",p:"Ôi, bông hoa đẹp quá___",opts:["!",".","?"],ans:"!",word:"câu cảm dùng dấu !"},
+{e:"🌅",p:"___ sáng, bé dậy thật sớm.",opts:["Buổi","buổi"],ans:"Buổi",word:"Buổi sáng (đầu câu)"},
+{e:"👦",p:"Bạn ___ là lớp trưởng của lớp bé.",opts:["Hùng","hùng"],ans:"Hùng",word:"tên Hùng"},
+{e:"📅",p:"___ nhật, cả nhà bé về quê.",opts:["Chủ","chủ"],ans:"Chủ",word:"Chủ nhật (đầu câu)"},
+{e:"🍎",p:"Bé thích táo___ cam và chuối.",opts:[",",".","?"],ans:",",word:"dấu phẩy ngăn các thứ"},
+{e:"🌅",p:"Sáng nay___ bé dậy rất sớm.",opts:[",",".","!"],ans:",",word:"dấu phẩy sau “Sáng nay”"},
+{e:"🧒",p:"___ là bạn thân nhất của bé.",opts:["An","an"],ans:"An",word:"tên An"},
+{e:"🐶",p:"Chú chó nhà bé tên là ___.",opts:["Mực","mực"],ans:"Mực",word:"chó Mực"},
+{e:"❓",p:"Bạn có thích đọc truyện không___",opts:["?",".","!"],ans:"?",word:"câu hỏi dùng dấu ?"}]}
+);
+
+/* Bay doan tham tu, moi doan dung 5 loi va moi doan mot khung canh khac.
+   Viet dang {tu sai>tu dung} cho de doc va dem loi. */
+function detParse(list){
+ return list.map(function(sent){
+  return sent.split(" ").map(function(tok){
+   var m=tok.match(/^\{([^>]+)>([^}]+)\}(.*)$/);
+   return m?{d:m[1]+m[3],w:m[1],fix:m[2],tail:m[3]}:{d:tok};
+  });
+ });
+}
+var DETPASSAGES=[
+{t:"Buổi sáng đến trường",s:[
+ "Buổi {xáng>sáng}, bé dậy sớm để đi học.",
+ "Mẹ {nàm>làm} xôi thơm cho bé ăn sáng.",
+ "Bé {trào>chào} cô giáo khi đến lớp.",
+ "Giờ ra chơi, {dó>gió} mát thổi qua sân trường.",
+ "Chơi xong, bé vào lớp {ngỉ>nghỉ} một lát rồi học tiếp."]},
+{t:"Chủ nhật về quê bà",s:[
+ "Chủ nhật, bé về quê thăm bà.",
+ "Con đường {nàng>làng} nhỏ rợp bóng cây xanh.",
+ "Bà {chồng>trồng} nhiều rau trong khu vườn.",
+ "Bé giúp bà {sách>xách} rổ rau vào nhà.",
+ "Buổi tối, bé ngồi trên {gế>ghế} nghe bà kể chuyện.",
+ "Bé {ngũ>ngủ} rất ngon trong vòng tay bà."]},
+{t:"Một giờ học vui",s:[
+ "Sáng nay, bé đến trường thật sớm.",
+ "Cô {dáo>giáo} mỉm cười đón cả lớp.",
+ "Bé chăm chú {nge>nghe} cô giảng bài.",
+ "Bé lấy vở từ trong {kặp>cặp} sách ra.",
+ "Bé viết chữ vào {tran>trang} vở mới tinh.",
+ "Cuối giờ, cả lớp cất {tyếng>tiếng} hát vang."]},
+{t:"Chiều mưa",s:[
+ "Chiều nay, trời đổ {mua>mưa} thật to.",
+ "Bé mặc áo mưa và đi ủng về nhà.",
+ "Nước mưa {chãy>chảy} thành dòng nhỏ bên đường.",
+ "Mẹ pha cho bé cốc {sửa>sữa} ấm.",
+ "Chú chó nhỏ {lằm>nằm} ngoan bên hiên nhà.",
+ "Bé thích ngắm mưa qua {cữa>cửa} sổ."]},
+{t:"Ngày đi biển",s:[
+ "Mùa hè, cả nhà bé đi {byển>biển}.",
+ "Sóng biển vỗ vào bờ {các>cát} trắng.",
+ "Bé xây lâu đài cát cùng anh {chai>trai}.",
+ "Bố {dữ>giữ} tay bé khi bé tắm biển.",
+ "Chiều về, bé nhặt được nhiều vỏ {xò>sò} đẹp."]},
+{t:"Ngày Tết vui",s:[
+ "Tết đến, nhà của bé rất vui.",
+ "Mẹ gói bánh {trưng>chưng} xanh thơm.",
+ "Bé mặc áo mới, đi {trúc>chúc} Tết ông bà.",
+ "Ông lì xì cho bé rồi {soa>xoa} đầu bé.",
+ "Ngoài sân, hoa đào nở {hồn>hồng} thắm.",
+ "Bé hứa năm mới sẽ {siên>siêng} năng học tập."]},
+{t:"Trong thư viện",s:[
+ "Giờ ra chơi, bé vào thư viện của trường.",
+ "Bé mượn một {quyễn>quyển} truyện tranh hay.",
+ "Câu {truyện>chuyện} về chú thỏ rất thú vị.",
+ "Bé ngồi {iên>yên} lặng đọc say sưa.",
+ "Đọc xong, bé {cãm>cảm} ơn cô thủ thư.",
+ "Bé hẹn ngày mai lại đến mượn sách {nửa>nữa}."]}
 ];
+var _detLast=-1;
 var _sp=null, _det=null;
 function spellGameById(id){ for(var i=0;i<SPELLGAMES.length;i++){ if(SPELLGAMES[i].id===id) return SPELLGAMES[i]; } return null; }
 function openSpellMap(){
  show("spell");
  if(!S.spell)S.spell={};
  document.getElementById("spellStars").textContent=sumObj(S.spell);
- var html=SPELLGAMES.map(function(g){ var st=S.spell[g.id]||0; return '<button class="spell-card" onclick="openSpellGame(\''+g.id+'\')"><span class="ic">'+g.ic+'</span><h3>'+g.title+'</h3><span class="st">'+starHTML(st)+'</span></button>'; }).join("");
+ var html=SPELLGAMES.map(function(g){ var st=S.spell[g.id]||0; return '<button class="spell-card" onclick="openSpellGame(\''+g.id+'\')"><span class="ic">'+g.ic+'</span><span class="spcopy"><h3>'+g.title+'</h3><small>'+g.qs.length+' câu · mỗi lượt 10 câu</small></span><span class="st">'+starHTML(st)+'</span></button>'; }).join("");
  var dst=S.spell.det||0;
- html+='<button class="spell-card" onclick="openDetective()"><span class="ic">🕵️</span><h3>Trò 7: Thám tử tìm lỗi sai – đoạn văn có 5 lỗi</h3><span class="st">'+starHTML(dst)+'</span></button>';
+ html+='<button class="spell-card" onclick="openDetective()"><span class="ic">🕵️</span><span class="spcopy"><h3>Trò '+(SPELLGAMES.length+1)+': Thám tử tìm lỗi sai</h3><small>'+DETPASSAGES.length+' đoạn văn · mỗi đoạn 5 lỗi, đổi đoạn mỗi lượt</small></span><span class="st">'+starHTML(dst)+'</span></button>';
  document.getElementById("spellList").innerHTML=html;
 }
 function spellFb(msg,good){ var f=document.getElementById("spellFeedback"); if(!f)return; f.textContent=msg; f.style.color=good===false?"#C62828":"#1B7A38"; }
 function openSpellGame(id){
  var g=spellGameById(id); if(!g)return;
- _sp={g:g,idx:0,first:true,firstCount:0,locked:false};
+ _sp={g:g,qs:shuffle(g.qs.slice()).slice(0,10),idx:0,first:true,firstCount:0,locked:false};
  _det=null;
  show("spellplay");
  document.getElementById("spellPlayTitle").textContent="✍️ "+g.title;
@@ -1507,25 +2034,24 @@ function openSpellGame(id){
  renderSpellQ();
 }
 function renderSpellQ(){
- if(!_sp)return; var g=_sp.g, q=g.qs[_sp.idx];
+ if(!_sp)return; var g=_sp.g, q=_sp.qs[_sp.idx];
  _sp.first=true; _sp.locked=false;
  var h='<div class="'+(g.gold?"goldrule":"rulebox")+'">'+g.rule+'</div>';
- h+='<div class="game"><p class="progline">📝 Câu '+(_sp.idx+1)+' / 10 &nbsp;•&nbsp; Đúng ngay lần đầu: '+_sp.firstCount+' câu</p>';
- h+='<div style="font-size:42px;text-align:center">'+q.e+'</div>';
- if(q.w){ h+='<p style="font-weight:800;font-size:18px;text-align:center;margin:4px 0">Điền chữ còn thiếu vào chỗ gạch chân nhé:</p><div class="fillword">'+q.w+'</div>'; }
- else { h+='<div class="bigQ" style="font-size:27px">'+q.p+'</div><p style="font-weight:800;font-size:18px;text-align:center;margin:2px 0">Chọn từ viết ĐÚNG để điền vào chỗ trống:</p>'; }
+ h+='<div class="game"><div class="gamebar"><p class="progline">📝 Câu '+(_sp.idx+1)+' / '+_sp.qs.length+' &nbsp;•&nbsp; Đúng ngay lần đầu: '+_sp.firstCount+'</p><span class="qemoji" aria-hidden="true">'+q.e+'</span></div>';
+ if(q.w){ h+='<p class="spellask">Điền chữ còn thiếu vào chỗ gạch chân nhé:</p><div class="fillword">'+q.w+'</div>'; }
+ else { h+='<div class="bigQ spellq">'+q.p+'</div><p class="spellask">Chọn đáp án viết ĐÚNG nhé:</p>'; }
  h+='<div class="opts">'+shuffle(q.opts.slice()).map(function(o){return '<button onclick="pickSpell(this)">'+o+'</button>';}).join("")+'</div></div>';
  document.getElementById("spellBody").innerHTML=h;
  spellFb("Bé tự đọc rồi chọn đáp án đúng nhé! 📖",true);
 }
 function pickSpell(btn){
- if(!_sp||_sp.locked)return; var g=_sp.g, q=g.qs[_sp.idx];
+ if(!_sp||_sp.locked)return; var g=_sp.g, q=_sp.qs[_sp.idx];
  if(btn.textContent.trim()===q.ans){
   btn.classList.add("correct"); _sp.locked=true;
   [].forEach.call(btn.parentNode.children,function(c){c.disabled=true;});
   logWithTag("spell:"+g.id,g.title,"tv",0,true);
   if(_sp.first)_sp.firstCount++;
-  if(_sp.idx>=9){ spellFb("Đúng rồi! Đó là câu cuối cùng! 🎉",true); setTimeout(finishSpellGame,1000); }
+  if(_sp.idx>=_sp.qs.length-1){ spellFb("Đúng rồi! Đó là câu cuối cùng! 🎉",true); setTimeout(finishSpellGame,1000); }
   else { spellFb("Đúng rồi! Từ đúng là “"+q.word+"” ⭐ Sang câu tiếp theo nhé!",true); setTimeout(function(){ _sp.idx++; renderSpellQ(); },1100); }
  } else {
   btn.classList.add("wrong"); btn.disabled=true; _sp.first=false;
@@ -1541,13 +2067,16 @@ function finishSpellGame(){
  save(); refreshHome();
  document.getElementById("spellPlayStars").textContent="⭐".repeat(stars)+"☆".repeat(3-stars);
  var seen={}, words=[];
- g.qs.forEach(function(q){ if(!seen[q.word]){seen[q.word]=1; words.push(q.word);} });
- document.getElementById("spellBody").innerHTML='<div class="game" style="text-align:center"><div style="font-size:46px">🎉🏆</div><p style="font-weight:900;font-size:23px;margin:6px 0">Bé làm xong “'+g.title+'” rồi!</p><p style="font-size:34px;margin:4px 0">'+"⭐".repeat(stars)+"☆".repeat(3-stars)+'</p><p class="guide">Đúng ngay lần đầu: <b>'+_sp.firstCount+' / 10 câu</b></p><div style="text-align:left"><p style="font-weight:900;font-size:19px">📖 Bảng từ đúng để bé xem lại:</p><div class="reviewlist">'+words.map(function(w){return '<span>✔ '+w+'</span>';}).join("")+'</div></div><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px"><button class="btn-green" onclick="openSpellGame(\''+g.id+'\')">🔄 Chơi lại trò này</button><button class="btn-orange" onclick="openSpellMap()">✍️ Về mục chính tả</button></div></div>';
+ _sp.qs.forEach(function(q){ if(!seen[q.word]){seen[q.word]=1; words.push(q.word);} });
+ document.getElementById("spellBody").innerHTML='<div class="game" style="text-align:center"><div style="font-size:46px">🎉🏆</div><p style="font-weight:900;font-size:23px;margin:6px 0">Bé làm xong “'+g.title+'” rồi!</p><p style="font-size:34px;margin:4px 0">'+"⭐".repeat(stars)+"☆".repeat(3-stars)+'</p><p class="guide">Đúng ngay lần đầu: <b>'+_sp.firstCount+' / '+_sp.qs.length+' câu</b> · Ngân hàng của trò này có '+g.qs.length+' câu, lượt sau sẽ khác</p><div style="text-align:left"><p style="font-weight:900;font-size:19px">📖 Bảng từ đúng để bé xem lại:</p><div class="reviewlist">'+words.map(function(w){return '<span>✔ '+w+'</span>';}).join("")+'</div></div><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px"><button class="btn-green" onclick="openSpellGame(\''+g.id+'\')">🔄 Lượt 10 câu khác</button><button class="btn-orange" onclick="openSpellMap()">✍️ Về mục chính tả</button></div></div>';
  spellFb("Giỏi quá! Sao của trò này đã được lưu vào tiến độ của bé rồi ⭐",true);
  _sp=null;
 }
 function openDetective(){
- _det={found:0,mistakes:0,fixed:{},cur:-1,curFirst:true};
+ var i=_detLast;
+ while(DETPASSAGES.length>1&&i===_detLast) i=Math.floor(Math.random()*DETPASSAGES.length);
+ _detLast=i;
+ _det={found:0,mistakes:0,fixed:{},cur:-1,curFirst:true,title:DETPASSAGES[i].t,sents:detParse(DETPASSAGES[i].s)};
  _sp=null;
  show("spellplay");
  document.getElementById("spellPlayTitle").textContent="🕵️ Thám tử tìm lỗi sai";
@@ -1558,10 +2087,10 @@ function openDetective(){
 function detKey(si,wi){ return si+"_"+wi; }
 function renderDetective(){
  if(!_det)return;
- var h='<div class="rulebox">🕵️ Đoạn văn dưới đây có đúng <b>5 từ viết sai</b> (trộn các cặp l/n, ch/tr, s/x, r/d/gi, ng/ngh). Bé <b>chạm vào từ sai</b> rồi chọn cách sửa đúng. Từ nào đúng rồi thì đừng chạm nhé!</div>';
+ var h='<div class="rulebox">🕵️ <b>'+_det.title+'</b> — đoạn văn có đúng <b>5 từ viết sai</b>, trộn đủ các cặp hay nhầm. Bé <b>chạm vào từ sai</b> rồi chọn cách sửa đúng nhé!</div>';
  h+='<div class="game"><p class="progline">🔍 Đã sửa đúng: '+_det.found+' / 5 lỗi</p><div class="detpara">';
- DETSENTS.forEach(function(sent,si){ sent.forEach(function(tok,wi){ var k=detKey(si,wi);
-  if(tok.w&&_det.fixed[k]){ h+='<button class="detword fixed" disabled>✔ '+tok.fix+'</button> '; }
+ _det.sents.forEach(function(sent,si){ sent.forEach(function(tok,wi){ var k=detKey(si,wi);
+  if(tok.w&&_det.fixed[k]){ h+='<button class="detword fixed" disabled>✔ '+tok.fix+(tok.tail||"")+'</button> '; }
   else { h+='<button class="detword" onclick="pickDetWord(this,'+si+','+wi+')">'+tok.d+'</button> '; }
  }); h+='<br>'; });
  h+='</div><div id="detFix"></div></div>';
@@ -1569,7 +2098,7 @@ function renderDetective(){
  spellFb("Bé tự đọc đoạn văn thật kỹ rồi chạm vào từ viết sai nhé! 📖",true);
 }
 function pickDetWord(btn,si,wi){
- if(!_det||_det.found>=5)return; var tok=DETSENTS[si][wi]; var k=detKey(si,wi);
+ if(!_det||_det.found>=5)return; var tok=_det.sents[si][wi]; var k=detKey(si,wi);
  if(_det.fixed[k])return;
  if(tok.w){
   _det.cur=k; _det.curFirst=true;
@@ -1585,7 +2114,7 @@ function pickDetWord(btn,si,wi){
  }
 }
 function pickDetFix(btn,si,wi){
- if(!_det)return; var tok=DETSENTS[si][wi]; var k=detKey(si,wi);
+ if(!_det)return; var tok=_det.sents[si][wi]; var k=detKey(si,wi);
  if(btn.textContent.trim()===tok.fix){
   btn.classList.add("correct"); _det.fixed[k]=true; _det.found++; _det.cur=-1;
   logWithTag("spell:det","Thám tử tìm lỗi sai – chính tả tổng hợp","tv",0,true);
@@ -1604,8 +2133,8 @@ function finishDetective(){
  if(stars>(S.spell.det||0))S.spell.det=stars;
  save(); refreshHome();
  document.getElementById("spellPlayStars").textContent="⭐".repeat(stars)+"☆".repeat(3-stars);
- var fixes=[]; DETSENTS.forEach(function(sent){ sent.forEach(function(tok){ if(tok.w)fixes.push(tok); }); });
- document.getElementById("spellBody").innerHTML='<div class="game" style="text-align:center"><div style="font-size:46px">🕵️🏆</div><p style="font-weight:900;font-size:23px;margin:6px 0">Thám tử giỏi quá! Bé sửa đúng cả 5 lỗi rồi!</p><p style="font-size:34px;margin:4px 0">'+"⭐".repeat(stars)+"☆".repeat(3-stars)+'</p><div style="text-align:left"><p style="font-weight:900;font-size:19px">📖 Bảng sửa lỗi để bé xem lại:</p><div class="reviewlist">'+fixes.map(function(t){return '<span>'+t.w+' → ✔ '+t.fix+'</span>';}).join("")+'</div></div><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px"><button class="btn-green" onclick="openDetective()">🔄 Chơi lại</button><button class="btn-orange" onclick="openSpellMap()">✍️ Về mục chính tả</button></div></div>';
+ var fixes=[]; _det.sents.forEach(function(sent){ sent.forEach(function(tok){ if(tok.w)fixes.push(tok); }); });
+ document.getElementById("spellBody").innerHTML='<div class="game" style="text-align:center"><div style="font-size:46px">🕵️🏆</div><p style="font-weight:900;font-size:23px;margin:6px 0">Thám tử giỏi quá! Bé sửa đúng cả 5 lỗi rồi!</p><p style="font-size:34px;margin:4px 0">'+"⭐".repeat(stars)+"☆".repeat(3-stars)+'</p><div style="text-align:left"><p style="font-weight:900;font-size:19px">📖 Bảng sửa lỗi để bé xem lại:</p><div class="reviewlist">'+fixes.map(function(t){return '<span>'+t.w+' → ✔ '+t.fix+'</span>';}).join("")+'</div></div><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px"><button class="btn-green" onclick="openDetective()">🔄 Đoạn văn khác</button><button class="btn-orange" onclick="openSpellMap()">✍️ Về mục chính tả</button></div></div>';
  spellFb("Sao của trò Thám tử đã được lưu vào tiến độ của bé rồi ⭐",true);
  _det=null;
 }
