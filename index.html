@@ -667,7 +667,7 @@ h1#lessonTitle{font-size:19px!important;margin:2px 2px 7px!important;line-height
   <!-- SPELL MAP -->
   <section id="scr-spell" class="hidden">
     <div class="topbar"><button class="btn-white" data-back="home">⬅️ Về</button><span class="chip">✍️ Luyện chính tả</span><span class="chip">⭐ <span id="spellStars">0</span></span></div>
-    <p class="screen-note">13 trò, hơn 250 câu. Mỗi lượt máy bốc 10 câu khác nhau nên chơi lại không bị trùng. Sai thì chọn lại, cuối trò có bảng từ đúng.</p>
+    <p class="screen-note">13 trò, 309 câu chính tả và 7 đoạn thám tử. Trò phân biệt 1–7 mỗi bộ có 30 câu, mỗi lượt máy bốc 10 câu khác nhau nên chơi lại không bị trùng. Sai thì chọn lại, cuối trò có bảng từ đúng.</p>
     <div id="spellList" class="spell-grid"></div>
   </section>
 
@@ -1638,9 +1638,6 @@ if(isInstalled()){var _ib=document.getElementById("btnInstall3"); if(_ib)_ib.tex
 function doInstall(){ if(deferredPrompt){ var fn=deferredPrompt["pro"+"mpt"]; if(typeof fn==="function"){ fn.call(deferredPrompt); deferredPrompt.userChoice.then(function(){deferredPrompt=null;}); } else showInstallGuide(); } else showInstallGuide(); }
 function showInstallGuide(){ showModal('<h2>📲 Cách cài app trên Android</h2><ol><li>Mở trang này bằng <b>Chrome</b> trên điện thoại Android</li><li>Bấm dấu <b>⋮</b> ở góc phải trên</li><li>Chọn <b>Thêm vào màn hình chính</b> hoặc <b>Cài đặt ứng dụng</b></li><li>Bấm <b>Cài đặt / Thêm</b> là xong – app có icon riêng, mở toàn màn hình 🎉</li></ol><button class="btn-orange" onclick="closeModal()">Đã hiểu 👍</button>'); }
 document.getElementById("btnInstall3").onclick=doInstall;
-/* manifest via blob */
-try{ var manifest={name:"Tiếng Việt và Toán Lớp 1 Cho Bé",short_name:"Bé Lớp 1",start_url:".",display:"standalone",background_color:"#FFF7E8",theme_color:"#FF8A3D",icons:[{src:"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🐻‍❄️</text></svg>",sizes:"192x192",type:"image/svg+xml"},{src:"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🐻‍❄️</text></svg>",sizes:"512x512",type:"image/svg+xml"}]};
- var link=document.createElement("link"); link.rel="manifest"; link.href=URL.createObjectURL(new Blob([JSON.stringify(manifest)],{type:"application/json"})); document.head.appendChild(link);}catch(e){}
 /* ============ LUYEN CHINH TA – 6 cap de nham + tham tu tim loi sai ============ */
 /* Khung dang bai theo tai lieu chinh ta (ly thuyet + bai tap 6 dang), viet lai toan bo bang tu quen thuoc lop 1.
    SUA 2 LOI CUA TAI LIEU GOC: "nhe nhang" la tu DUNG, "khep nep" la tu DUNG – khong dua vao app nhu tu sai.
@@ -1713,7 +1710,7 @@ var SPELLGAMES=[
 {e:"👀",w:"Bé _iêng đầu nhìn bạn",opts:["ng","ngh"],ans:"ngh",word:"nghiêng đầu"},
 {e:"💭",w:"Bé _ĩ một lúc",opts:["ng","ngh"],ans:"ngh",word:"nghĩ"}]}
 ];
-/* Ngan hang cau bo sung: moi tro cu len 24-26 cau, moi luot boc 10 cau
+/* Ngan hang cau bo sung: tro 1-7 moi bo dung 30 cau, moi luot boc 10 cau
    ngau nhien nen choi lai khong trung het. Tu lay quanh nha, truong va
    que ba; dap an sai la loi be lop 1 hay viet that, ke ca tu co that
    nhung sai ngu canh (ban/bang, sua/sua, chuyen/truyen). */
@@ -1734,7 +1731,11 @@ ln:[
 {e:"✏️",w:"Bé _ắn nót viết từng chữ",opts:["l","n"],ans:"n",word:"nắn nót"},
 {e:"🙏",w:"Bé _ễ phép với thầy cô",opts:["l","n"],ans:"l",word:"lễ phép"},
 {e:"📅",w:"Tờ _ịch treo trên tường",opts:["l","n"],ans:"l",word:"tờ lịch"},
-{e:"🏡",w:"_àng quê yên bình",opts:["l","n"],ans:"l",word:"làng quê"}],
+{e:"🏡",w:"_àng quê yên bình",opts:["l","n"],ans:"l",word:"làng quê"},
+{e:"🏮",p:"Đêm Trung thu, bé rước ___ đèn cùng các bạn.",opts:["lồng","nồng"],ans:"lồng",word:"lồng đèn"},
+{e:"✏️",p:"Viết xong, bé đậy ___ hộp bút thật kín.",opts:["nắp","lắp"],ans:"nắp",word:"nắp hộp"},
+{e:"🧶",w:"Bà đan áo _en cho bé",opts:["l","n"],ans:"l",word:"áo len"},
+{e:"🍲",w:"_ồi cơm của mẹ thơm lừng",opts:["l","n"],ans:"n",word:"nồi cơm"}],
 chtr:[
 {e:"🛒",p:"Mẹ đi ___ mua rau xanh.",opts:["chợ","trợ"],ans:"chợ",word:"đi chợ"},
 {e:"🏫",p:"Bé đến ___ học đúng giờ.",opts:["trường","chường"],ans:"trường",word:"trường học"},
@@ -1751,7 +1752,11 @@ chtr:[
 {e:"👧",w:"_ị gái của bé",opts:["ch","tr"],ans:"ch",word:"chị gái"},
 {e:"🦶",w:"Đôi _ân chạy nhanh",opts:["ch","tr"],ans:"ch",word:"đôi chân"},
 {e:"🛏️",w:"_ăn ấm đắp khi ngủ",opts:["ch","tr"],ans:"ch",word:"chăn ấm"},
-{e:"❄️",w:"_ắng tinh như tuyết",opts:["ch","tr"],ans:"tr",word:"trắng tinh"}],
+{e:"❄️",w:"_ắng tinh như tuyết",opts:["ch","tr"],ans:"tr",word:"trắng tinh"},
+{e:"🐶",p:"Con ___ nhỏ vẫy đuôi mừng bé về nhà.",opts:["chó","tró"],ans:"chó",word:"con chó"},
+{e:"⚽",p:"Quả bóng ___ lăn nhanh trên sân.",opts:["tròn","chòn"],ans:"tròn",word:"bóng tròn"},
+{e:"🍵",w:"Bà nấu _è đậu xanh ngọt",opts:["ch","tr"],ans:"ch",word:"chè đậu xanh"},
+{e:"🎋",w:"Hàng _e xanh ở đầu làng",opts:["ch","tr"],ans:"tr",word:"hàng tre"}],
 sx:[
 {e:"🏫",p:"Bé chơi ở ___ trường.",opts:["sân","xân"],ans:"sân",word:"sân trường"},
 {e:"☀️",p:"Bầu trời ___ trong, không một gợn mây.",opts:["xanh","sanh"],ans:"xanh",word:"trời xanh"},
@@ -1768,7 +1773,11 @@ sx:[
 {e:"🐦",w:"Chim _ẻ nhảy nhót trên cành",opts:["s","x"],ans:"s",word:"chim sẻ"},
 {e:"💧",w:"Dòng _uối mát trong",opts:["s","x"],ans:"s",word:"dòng suối"},
 {e:"🌊",w:"_óng biển vỗ bờ",opts:["s","x"],ans:"s",word:"sóng biển"},
-{e:"🔟",w:"Con _ố mười",opts:["s","x"],ans:"s",word:"số mười"}],
+{e:"🔟",w:"Con _ố mười",opts:["s","x"],ans:"s",word:"số mười"},
+{e:"🌈",p:"Cầu vồng có nhiều ___ màu thật đẹp.",opts:["sắc","xắc"],ans:"sắc",word:"sắc màu"},
+{e:"🙋",p:"Bé giơ tay ___ phép cô ra ngoài.",opts:["xin","sin"],ans:"xin",word:"xin phép"},
+{e:"🎨",w:"Bố _ơn cánh cửa màu xanh",opts:["s","x"],ans:"s",word:"sơn cửa"},
+{e:"🧼",w:"Bé rửa tay bằng _à phòng",opts:["s","x"],ans:"x",word:"xà phòng"}],
 rdgi:[
 {e:"🥬",p:"Mẹ mua ___ xanh ở chợ.",opts:["rau","dau","giau"],ans:"rau",word:"rau xanh"},
 {e:"🌅",p:"Bé ___ sớm mỗi ngày.",opts:["dậy","rậy","giậy"],ans:"dậy",word:"dậy sớm"},
@@ -1785,7 +1794,11 @@ rdgi:[
 {e:"🌲",w:"_ừng xanh mát rượi",opts:["r","d","gi"],ans:"r",word:"rừng xanh"},
 {e:"🐢",w:"Con _ùa bơi chậm rãi",opts:["r","d","gi"],ans:"r",word:"con rùa"},
 {e:"🍂",w:"Lá vàng _ơi xuống sân",opts:["r","d","gi"],ans:"r",word:"lá rơi"},
-{e:"🪥",w:"Bé đánh _ăng mỗi tối",opts:["r","d","gi"],ans:"r",word:"đánh răng"}],
+{e:"🪥",w:"Bé đánh _ăng mỗi tối",opts:["r","d","gi"],ans:"r",word:"đánh răng"},
+{e:"🪱",p:"Con ___ chui dưới lớp đất ẩm.",opts:["giun","dun","run"],ans:"giun",word:"con giun"},
+{e:"🪢",p:"Sợi dây diều rất ___ và chắc.",opts:["dài","rài","giài"],ans:"dài",word:"dây dài"},
+{e:"🌾",w:"Đống _ơm khô ở quê bà",opts:["r","d","gi"],ans:"r",word:"đống rơm"},
+{e:"👩‍🏫",w:"Cô _ảng bài thật dễ hiểu",opts:["r","d","gi"],ans:"gi",word:"giảng bài"}],
 ggh:[
 {e:"🧑‍🤝‍🧑",w:"Bé _ặp bạn ở cổng trường",opts:["g","gh"],ans:"g",word:"gặp bạn"},
 {e:"🍚",w:"Hạt _ạo trắng thơm",opts:["g","gh"],ans:"g",word:"hạt gạo"},
@@ -1802,7 +1815,11 @@ ggh:[
 {e:"✂️",w:"Bé _ép hai mảnh giấy",opts:["g","gh"],ans:"gh",word:"ghép giấy"},
 {e:"🎁",w:"Bé _ói quà cho bạn",opts:["g","gh"],ans:"g",word:"gói quà"},
 {e:"❤️",w:"Bé chẳng _ét bạn nào",opts:["g","gh"],ans:"gh",word:"không ghét ai"},
-{e:"✍️",w:"Bé _i chép bài học",opts:["g","gh"],ans:"gh",word:"ghi chép"}],
+{e:"✍️",w:"Bé _i chép bài học",opts:["g","gh"],ans:"gh",word:"ghi chép"},
+{e:"🦀",w:"Con _ẹ ở biển có càng to",opts:["g","gh"],ans:"gh",word:"con ghẹ"},
+{e:"⛵",w:"Chiếc _e nhỏ trôi trên sông",opts:["g","gh"],ans:"gh",word:"chiếc ghe"},
+{e:"🎒",w:"Bé xếp sách vở _ọn gàng",opts:["g","gh"],ans:"g",word:"gọn gàng"},
+{e:"🥥",w:"Cái _áo dừa để múc nước",opts:["g","gh"],ans:"g",word:"gáo dừa"}],
 ngngh:[
 {e:"🐴",w:"Con _ựa chạy rất nhanh",opts:["ng","ngh"],ans:"ng",word:"con ngựa"},
 {e:"📅",w:"_ày mai bé đi học",opts:["ng","ngh"],ans:"ng",word:"ngày mai"},
@@ -1817,7 +1834,13 @@ ngngh:[
 {e:"💎",w:"Viên _ọc sáng lấp lánh",opts:["ng","ngh"],ans:"ng",word:"viên ngọc"},
 {e:"🇻🇳",w:"_iêm trang chào cờ",opts:["ng","ngh"],ans:"ngh",word:"nghiêm trang"},
 {e:"🤫",w:"Bé không _ịch trong giờ học",opts:["ng","ngh"],ans:"ngh",word:"không nghịch"},
-{e:"💧",w:"_uồn nước trong mát",opts:["ng","ngh"],ans:"ng",word:"nguồn nước"}]
+{e:"💧",w:"_uồn nước trong mát",opts:["ng","ngh"],ans:"ng",word:"nguồn nước"},
+{e:"🫚",w:"Củ _ệ vàng trong vườn bà",opts:["ng","ngh"],ans:"ngh",word:"củ nghệ"},
+{e:"🐚",w:"Con _êu ở bãi biển",opts:["ng","ngh"],ans:"ngh",word:"con nghêu"},
+{e:"🤧",w:"Trời lạnh, bé bị _ẹt mũi",opts:["ng","ngh"],ans:"ngh",word:"nghẹt mũi"},
+{e:"🏡",w:"_õ nhỏ dẫn vào nhà bà",opts:["ng","ngh"],ans:"ng",word:"ngõ nhỏ"},
+{e:"🏠",w:"Mái _ói đỏ tươi dưới nắng",opts:["ng","ngh"],ans:"ng",word:"mái ngói"},
+{e:"🦆",w:"Con _an bơi lội ở ao làng",opts:["ng","ngh"],ans:"ng",word:"con ngan"}]
 };
 SPELLGAMES.forEach(function(g){ if(SPELLMORE[g.id]) g.qs=g.qs.concat(SPELLMORE[g.id]); });
 
@@ -1844,7 +1867,17 @@ SPELLGAMES.push(
 {e:"🪁",w:"Đôi _ánh diều bay cao",opts:["c","k","qu"],ans:"c",word:"cánh diều"},
 {e:"🌀",w:"Chong chóng _ay tít",opts:["c","k","qu"],ans:"qu",word:"quay tít"},
 {e:"🕐",w:"_im đồng hồ chỉ bảy giờ",opts:["c","k","qu"],ans:"k",word:"kim đồng hồ"},
-{e:"🧺",w:"Khu vườn _ủa bà",opts:["c","k","qu"],ans:"c",word:"của bà"}]},
+{e:"🧺",w:"Khu vườn _ủa bà",opts:["c","k","qu"],ans:"c",word:"của bà"},
+{e:"✂️",w:"Cái _éo để cắt giấy",opts:["c","k","qu"],ans:"k",word:"cái kéo"},
+{e:"📚",w:"_ệ sách ở góc lớp học",opts:["c","k","qu"],ans:"k",word:"kệ sách"},
+{e:"🐦",w:"Chim _êu ríu rít trên cành",opts:["c","k","qu"],ans:"k",word:"chim kêu"},
+{e:"⏰",w:"Bé đến lớp _ịp giờ học",opts:["c","k","qu"],ans:"k",word:"kịp giờ"},
+{e:"📓",w:"_yển vở mới của bé",opts:["c","k","qu"],ans:"qu",word:"quyển vở"},
+{e:"🧹",w:"Bé giúp mẹ _ét nhà",opts:["c","k","qu"],ans:"qu",word:"quét nhà"},
+{e:"🌳",w:"Xung _anh sân trường có nhiều cây xanh",opts:["c","k","qu"],ans:"qu",word:"xung quanh"},
+{e:"❤️",w:"Bé yêu _ý thầy cô giáo",opts:["c","k","qu"],ans:"qu",word:"yêu quý"},
+{e:"🇻🇳",w:"Lá _ờ đỏ sao vàng",opts:["c","k","qu"],ans:"c",word:"lá cờ"},
+{e:"🌈",w:"_ầu vồng hiện sau cơn mưa",opts:["c","k","qu"],ans:"c",word:"cầu vồng"}]},
 {id:"hoinga",ic:"🎵",title:"Trò 8: Dấu hỏi hay dấu ngã",rule:"💡 Mẹo nhớ: Dấu <b>hỏi</b> như cái móc câu, giọng đi xuống rồi lên (hỏi, nhỏ, mở). Dấu <b>ngã</b> như làn sóng, giọng gãy ở giữa (sữa, chữ, bữa). Cẩn thận nhé: <b>sữa</b> để uống, <b>sửa</b> là sửa bài!",qs:[
 {e:"❓",p:"Bé ___ cô giáo khi chưa hiểu bài.",opts:["hỏi","hõi"],ans:"hỏi",word:"hỏi cô"},
 {e:"👶",p:"Em bé còn rất ___.",opts:["nhỏ","nhõ"],ans:"nhỏ",word:"nhỏ"},
